@@ -1,21 +1,25 @@
 {
   "edition": "19.0",
-  "generated": "2026-11-27 16:45",
+  "generated": "2026-11-30 05:33",
   "totals": {
-    "override": 797,
-    "converged": 0,
-    "conflict": 0,
+    "override": 777,
+    "converged": 111,
+    "conflict": 1,
     "new-correct": 0,
     "new-corrected": 0,
     "new-ours": 0,
-    "new-manual": 0,
+    "new-manual": 8,
     "flagged": 0,
-    "removed": 0,
-    "noop": 60101
+    "removed": 5,
+    "noop": 60004
   },
   "delta": {
-    "override": -1,
-    "noop": 1
+    "override": -20,
+    "converged": 111,
+    "conflict": 1,
+    "new-manual": 8,
+    "removed": 5,
+    "noop": -97
   },
   "top_modules": [
     {
@@ -23,12 +27,12 @@
       "count": 142
     },
     {
-      "module": "account",
-      "count": 110
-    },
-    {
       "module": "base",
       "count": 99
+    },
+    {
+      "module": "account",
+      "count": 95
     },
     {
       "module": "website",
@@ -55,7 +59,53 @@
     "terms": [],
     "flagged": []
   },
-  "conflicts": [],
-  "new": [],
+  "conflicts": [
+    {
+      "module": "crm_iap_enrich",
+      "count": 1
+    }
+  ],
+  "new": [
+    {
+      "module": "account",
+      "msgid": "Auto-posting enabled: %(auto_post_name)s. Next accounting date: %(move_date)s.",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "Sanitized Bank Account Number",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "The recurrence will end on %(date)s (included).",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "This move is configured to be posted automatically at the accounting date: %(dat",
+      "translation": ""
+    },
+    {
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve a partner corresponding to '%s' with the same endpoint. A new",
+      "translation": ""
+    },
+    {
+      "module": "account_tax_python",
+      "msgid": "Compute the amount of the tax.\n\n:param base: float, actual amount on which the t",
+      "translation": ""
+    },
+    {
+      "module": "loyalty",
+      "msgid": "%s (copy)",
+      "translation": ""
+    },
+    {
+      "module": "mail",
+      "msgid": "Only administrators can modify 'model', 'res_id' and 'message_type' fields.",
+      "translation": ""
+    }
+  ],
   "flagged": []
 }

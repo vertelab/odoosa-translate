@@ -15,6 +15,11 @@ msgid "Company"
 msgstr "Bolag"
 
 #. module: hr_expense
+# conflict | officiell: 'Företagskort'
+msgid "Company Card"
+msgstr "Bolagskort"
+
+#. module: hr_expense
 # override | officiell: 'Bokföringspost'
 msgid "Journal Entry"
 msgstr "Verifikat"
@@ -38,6 +43,11 @@ msgstr "Verifikat har raderats"
 # override | officiell: 'Återställ bokföringspost till utkast'
 msgid "Journal entry reset to draft"
 msgstr "Återställ verifikat till utkast"
+
+#. module: hr_expense
+# conflict | officiell: 'Betalt med företagskort'
+msgid "Paid by Company card"
+msgstr "Betalt med bolagskort"
 
 #. module: hr_expense
 # override | officiell: 'Tillåten betalningsmetod för kostnader som betalas av

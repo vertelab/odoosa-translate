@@ -1,19 +1,26 @@
 {
   "edition": "20.0",
-  "generated": "2026-11-27 16:45",
+  "generated": "2026-11-30 05:34",
   "totals": {
-    "override": 633,
-    "converged": 0,
-    "conflict": 0,
+    "override": 612,
+    "converged": 594,
+    "conflict": 4,
     "new-correct": 0,
     "new-corrected": 0,
     "new-ours": 0,
-    "new-manual": 0,
+    "new-manual": 38,
     "flagged": 0,
-    "removed": 0,
-    "noop": 63381
+    "removed": 18,
+    "noop": 62786
   },
-  "delta": {},
+  "delta": {
+    "override": -21,
+    "converged": 594,
+    "conflict": 4,
+    "new-manual": 38,
+    "removed": 18,
+    "noop": -595
+  },
   "top_modules": [
     {
       "module": "crm",
@@ -21,7 +28,7 @@
     },
     {
       "module": "account",
-      "count": 109
+      "count": 96
     },
     {
       "module": "website",
@@ -32,16 +39,16 @@
       "count": 23
     },
     {
-      "module": "mass_mailing_themes",
-      "count": 18
+      "module": "point_of_sale",
+      "count": 20
     },
     {
       "module": "account_peppol",
-      "count": 17
+      "count": 18
     },
     {
-      "module": "point_of_sale",
-      "count": 16
+      "module": "mass_mailing_themes",
+      "count": 18
     },
     {
       "module": "hr",
@@ -52,7 +59,211 @@
     "terms": [],
     "flagged": []
   },
-  "conflicts": [],
-  "new": [],
+  "conflicts": [
+    {
+      "module": "crm_iap_enrich",
+      "count": 1
+    },
+    {
+      "module": "hr_expense",
+      "count": 2
+    },
+    {
+      "module": "payment_dpo",
+      "count": 1
+    }
+  ],
+  "new": [
+    {
+      "module": "account",
+      "msgid": "Auto-posting enabled: %(auto_post_name)s. Next accounting date: %(move_date)s.",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "Default Purchase Tax must be a tax with 'Purchases' type.",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "Default Sale Tax must be a tax with 'Sales' type.",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "Sanitized Bank Account Number",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "The recurrence will end on %(date)s (included).",
+      "translation": ""
+    },
+    {
+      "module": "account",
+      "msgid": "This move is configured to be posted automatically at the accounting date: %(dat",
+      "translation": ""
+    },
+    {
+      "module": "account_peppol",
+      "msgid": "There was an error while importing the bill, you can find attached the incoming ",
+      "translation": ""
+    },
+    {
+      "module": "calendar",
+      "msgid": "Pick a date and time",
+      "translation": ""
+    },
+    {
+      "module": "hr_holidays",
+      "msgid": "%(success_count)s time off request(s) created successfully.",
+      "translation": ""
+    },
+    {
+      "module": "hr_holidays",
+      "msgid": "<i class=\"oi\" data-icon=\"arrow_forward\" aria-label=\"to\" title=\"To\"/>",
+      "translation": ""
+    },
+    {
+      "module": "hr_holidays",
+      "msgid": "External ID",
+      "translation": ""
+    },
+    {
+      "module": "hr_holidays",
+      "msgid": "Time Off Generated",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Birth Leave (days 1-3)",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Birth Leave (days 4-20)",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Default: Work",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Educational leave",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "European Leave",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Flemish Training Leave",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Foster Care Leave",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Industrial accident (31d-6m)",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Strike Absence",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Time Credit",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Unpaid Compensatory Rest",
+      "translation": ""
+    },
+    {
+      "module": "hr_work_entry",
+      "msgid": "Unpaid Leave",
+      "translation": ""
+    },
+    {
+      "module": "loyalty",
+      "msgid": "%s (copy)",
+      "translation": ""
+    },
+    {
+      "module": "mail",
+      "msgid": "Translation service unavailable",
+      "translation": ""
+    },
+    {
+      "module": "partnership",
+      "msgid": "Partners Label",
+      "translation": ""
+    },
+    {
+      "module": "point_of_sale",
+      "msgid": "Are you sure you want to cancel the ongoing payment?",
+      "translation": ""
+    },
+    {
+      "module": "point_of_sale",
+      "msgid": "Are you sure you want to force the ongoing payment?",
+      "translation": ""
+    },
+    {
+      "module": "point_of_sale",
+      "msgid": "This order is being cancelled, please wait a moment.",
+      "translation": ""
+    },
+    {
+      "module": "point_of_sale",
+      "msgid": "This order is currently syncing, please wait a moment before cancelling it.",
+      "translation": ""
+    },
+    {
+      "module": "product_matrix",
+      "msgid": "%(products)s have more than %(limit)s attribute combinations and cannot be selec",
+      "translation": ""
+    },
+    {
+      "module": "product_matrix",
+      "msgid": "Too many combinations",
+      "translation": ""
+    },
+    {
+      "module": "project_mrp_account",
+      "msgid": "[EXTRA COST] %s",
+      "translation": ""
+    },
+    {
+      "module": "project_timesheet_holidays",
+      "msgid": "Publisher Warranty Contract",
+      "translation": ""
+    },
+    {
+      "module": "sale_margin",
+      "msgid": "You cannot change the margin of a line with a 100% discount.",
+      "translation": ""
+    },
+    {
+      "module": "web_hierarchy",
+      "msgid": "The hierarchy cannot display more than %s records. Try to refine your search cri",
+      "translation": ""
+    },
+    {
+      "module": "website_partner",
+      "msgid": "User",
+      "translation": ""
+    }
+  ],
   "flagged": []
 }

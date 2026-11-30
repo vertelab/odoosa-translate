@@ -1,19 +1,26 @@
 {
   "edition": "18.0",
-  "generated": "2026-11-27 16:44",
+  "generated": "2026-11-30 05:31",
   "totals": {
-    "override": 795,
-    "converged": 0,
-    "conflict": 0,
+    "override": 772,
+    "converged": 155,
+    "conflict": 3,
     "new-correct": 0,
     "new-corrected": 0,
     "new-ours": 0,
-    "new-manual": 0,
+    "new-manual": 15,
     "flagged": 0,
-    "removed": 0,
-    "noop": 55501
+    "removed": 6,
+    "noop": 55360
   },
-  "delta": {},
+  "delta": {
+    "override": -23,
+    "converged": 155,
+    "conflict": 3,
+    "new-manual": 15,
+    "removed": 6,
+    "noop": -141
+  },
   "top_modules": [
     {
       "module": "base",
@@ -25,7 +32,7 @@
     },
     {
       "module": "account",
-      "count": 105
+      "count": 85
     },
     {
       "module": "website",
@@ -52,7 +59,92 @@
     "terms": [],
     "flagged": []
   },
-  "conflicts": [],
-  "new": [],
+  "conflicts": [
+    {
+      "module": "crm_iap_enrich",
+      "count": 1
+    },
+    {
+      "module": "stock_account",
+      "count": 2
+    }
+  ],
+  "new": [
+    {
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve a partner corresponding to '%s' with the same endpoint. A new",
+      "translation": ""
+    },
+    {
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve the tax for line '%(line)s': a new tax '%(tax_name)s' was cre",
+      "translation": ""
+    },
+    {
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve the tax: %(amount)s %% for the document level allowance/charg",
+      "translation": ""
+    },
+    {
+      "module": "account_peppol",
+      "msgid": "%(proxy_type)s document (UUID: %(uuid)s) has been received successfully from %(p",
+      "translation": ""
+    },
+    {
+      "module": "account_tax_python",
+      "msgid": "Compute the amount of the tax.\n\n:param base: float, actual amount on which the t",
+      "translation": ""
+    },
+    {
+      "module": "account_tax_python",
+      "msgid": "Invalid formula '%(formula)s'.\nRead a field of a product with product.<field> an",
+      "translation": ""
+    },
+    {
+      "module": "mail",
+      "msgid": "Only administrators can modify 'model', 'res_id' and 'message_type' fields.",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "(irreversible, change the API key afterwards to the new one)",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Enable the Places API",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Get an API key",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Set up a Google Proje",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "Google Places Use Api New",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "Only administrators can switch to the Places API (New).",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "Switch to the new one",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "This API is deprecated.",
+      "translation": ""
+    }
+  ],
   "flagged": []
 }

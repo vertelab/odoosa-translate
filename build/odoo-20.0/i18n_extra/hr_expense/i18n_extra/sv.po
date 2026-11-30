@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: odoosa-hr_expense\n"
-"POT-Creation-Date: 2026-11-27 16:45\n"
-"PO-Revision-Date: 2026-11-27 16:45\n"
+"POT-Creation-Date: 2026-11-30 05:34\n"
+"PO-Revision-Date: 2026-11-30 05:34\n"
 "Last-Translator: odoosa-translate\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
@@ -23,6 +23,11 @@ msgstr "<span class=\"o_stat_text\">Verifikat</span>"
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
 msgid "Company"
 msgstr "Bolag"
+
+#. module: hr_expense
+#: model:ir.model.fields.selection,name:hr_expense.selection__hr_expense__payment_mode__company_account
+msgid "Company Card"
+msgstr "Bolagskort"
 
 #. module: hr_expense
 #: model:ir.model,name:hr_expense.model_account_move
@@ -49,6 +54,11 @@ msgstr "Verifikat har raderats"
 #: model:mail.message.subtype,description:hr_expense.mt_expense_entry_draft
 msgid "Journal entry reset to draft"
 msgstr "Återställ verifikat till utkast"
+
+#. module: hr_expense
+#: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_view_search
+msgid "Paid by Company card"
+msgstr "Betalt med bolagskort"
 
 #. module: hr_expense
 #: model_terms:ir.ui.view,arch_db:hr_expense.res_config_settings_view_form
