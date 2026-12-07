@@ -1,25 +1,25 @@
 {
   "edition": "19.0",
-  "generated": "2026-11-30 05:33",
+  "generated": "2026-12-07 05:33",
   "totals": {
-    "override": 777,
-    "converged": 111,
-    "conflict": 1,
+    "override": 768,
+    "converged": 82,
+    "conflict": 10,
     "new-correct": 0,
     "new-corrected": 0,
     "new-ours": 0,
-    "new-manual": 8,
+    "new-manual": 26,
     "flagged": 0,
-    "removed": 5,
-    "noop": 60004
+    "removed": 4,
+    "noop": 60037
   },
   "delta": {
-    "override": -20,
-    "converged": 111,
-    "conflict": 1,
-    "new-manual": 8,
-    "removed": 5,
-    "noop": -97
+    "override": -9,
+    "converged": -29,
+    "conflict": 9,
+    "new-manual": 18,
+    "removed": -1,
+    "noop": 33
   },
   "top_modules": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "module": "account",
-      "count": 95
+      "count": 92
     },
     {
       "module": "website",
@@ -61,49 +61,139 @@
   },
   "conflicts": [
     {
-      "module": "crm_iap_enrich",
-      "count": 1
+      "module": "account",
+      "count": 10
     }
   ],
   "new": [
     {
       "module": "account",
-      "msgid": "Auto-posting enabled: %(auto_post_name)s. Next accounting date: %(move_date)s.",
-      "translation": ""
-    },
-    {
-      "module": "account",
-      "msgid": "Sanitized Bank Account Number",
-      "translation": ""
-    },
-    {
-      "module": "account",
-      "msgid": "The recurrence will end on %(date)s (included).",
-      "translation": ""
-    },
-    {
-      "module": "account",
-      "msgid": "This move is configured to be posted automatically at the accounting date: %(dat",
+      "msgid": "EU OSS tax mapping has been successfully activated and updated.",
       "translation": ""
     },
     {
       "module": "account_edi_ubl_cii",
-      "msgid": "Could not retrieve a partner corresponding to '%s' with the same endpoint. A new",
+      "msgid": "%s should have a CVR number in the Company ID field.",
       "translation": ""
     },
     {
-      "module": "account_tax_python",
-      "msgid": "Compute the amount of the tax.\n\n:param base: float, actual amount on which the t",
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve the tax for line '%(line)s': a new tax '%(tax_name)s' was cre",
       "translation": ""
     },
     {
-      "module": "loyalty",
-      "msgid": "%s (copy)",
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve the tax: %(amount)s %% for the document level allowance/charg",
+      "translation": ""
+    },
+    {
+      "module": "account_edi_ubl_cii",
+      "msgid": "Luxembourg Register of legal persons",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "(irreversible, change the API key afterwards to the new one)",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Enable the Places API",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Get an API key",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Set up a Google Proje",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "Google Places Use Api New",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "Only administrators can switch to the Places API (New).",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "Switch to the new one",
+      "translation": ""
+    },
+    {
+      "module": "google_address_autocomplete",
+      "msgid": "This API is deprecated.",
+      "translation": ""
+    },
+    {
+      "module": "hr_holidays",
+      "msgid": "Maximum negative balance allowed, in the unit of this time-off type.",
       "translation": ""
     },
     {
       "module": "mail",
-      "msgid": "Only administrators can modify 'model', 'res_id' and 'message_type' fields.",
+      "msgid": "Attachment not found",
+      "translation": ""
+    },
+    {
+      "module": "mail",
+      "msgid": "The call invitation must belong to the member's channel.",
+      "translation": ""
+    },
+    {
+      "module": "mail",
+      "msgid": "You are not allowed to delete this attachment.",
+      "translation": ""
+    },
+    {
+      "module": "purchase",
+      "msgid": "Failed to send the email.",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "(irreversible, change the API key afterwards to the new one)",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Enable the Places API",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Get an API key",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Set up a Google Proje",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "Only administrators can switch to the Places API (New).",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "Switch to the new one",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "This API is deprecated.",
+      "translation": ""
+    },
+    {
+      "module": "website_sale_autocomplete",
+      "msgid": "Website Google Places Use Api New",
       "translation": ""
     }
   ],

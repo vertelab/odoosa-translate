@@ -10,6 +10,6 @@ msgid "Company Token"
 msgstr "Bolagstoken"
 
 #. module: payment_dpo
-# conflict | officiell: 'DPO företagstoken'
+# override | officiell: 'DPO företagstoken'
 msgid "DPO Company Token"
 msgstr "DPO bolagstoken"

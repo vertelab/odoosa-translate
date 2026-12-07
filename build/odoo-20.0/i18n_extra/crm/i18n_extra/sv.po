@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: odoosa-crm\n"
-"POT-Creation-Date: 2026-11-30 05:34\n"
-"PO-Revision-Date: 2026-11-30 05:34\n"
+"POT-Creation-Date: 2026-12-07 05:34\n"
+"PO-Revision-Date: 2026-12-07 05:34\n"
 "Last-Translator: odoosa-translate\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
@@ -372,7 +372,7 @@ msgstr "Berika kundämnen"
 #. module: crm
 #: model_terms:ir.ui.view,arch_db:crm.res_config_settings_view_form
 msgid "Lead Generation"
-msgstr "Kundämnegenerering"
+msgstr "Kundämne-generering"
 
 #. module: crm
 #: model_terms:ir.ui.view,arch_db:crm.res_config_settings_view_form
@@ -479,7 +479,7 @@ msgstr "Antal kundämnen"
 #. module: crm
 #: model_terms:ir.ui.view,arch_db:crm.crm_case_calendar_view_leads
 msgid "Leads Generation"
-msgstr "Kundämnengeneration"
+msgstr "Kundämne-generering"
 
 #. module: crm
 #: model_terms:ir.actions.act_window,help:crm.crm_lead_all_leads
@@ -505,7 +505,7 @@ msgstr "Otilldelade kundämnen"
 #. module: crm
 #: model:ir.model.fields,field_description:crm.field_crm_merge_opportunity__opportunity_ids
 msgid "Leads/Opportunities"
-msgstr "Kundämnen/möjligheter"
+msgstr "Kundämnen/Möjligheter"
 
 #. module: crm
 #: model:ir.model.fields,field_description:crm.field_utm_campaign__crm_lead_count

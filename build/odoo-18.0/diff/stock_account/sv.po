@@ -15,7 +15,7 @@ msgid "Company"
 msgstr "Bolag"
 
 #. module: stock_account
-# conflict | officiell: 'Manuell: Lagervärderingsverifikationer bokförs inte
+# override | officiell: 'Manuell: Lagervärderingsverifikationer bokförs inte
 # automatiskt.\n        Automatisk: Lagervärderingsverifikationer skapas
 # automatiskt när en produkt kommer in i eller skickas ut från företaget.'
 msgid ""
@@ -38,7 +38,7 @@ msgstr ""
 "det totala värdet av produktens värderingslager"
 
 #. module: stock_account
-# conflict | officiell: 'Transportraderna är inte i konsekventa tillstånd: de
+# override | officiell: 'Transportraderna är inte i konsekventa tillstånd: de
 # delar inte samma ursprungs- eller destinationsföretag.'
 msgid ""
 "The move lines are not in a consistent states: they do not share the same "

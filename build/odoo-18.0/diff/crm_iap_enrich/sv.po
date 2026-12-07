@@ -5,7 +5,7 @@ msgstr ""
 "Language: sv\n"
 
 #. module: crm_iap_enrich
-# conflict | officiell: '<span>Ingen företagsinformation hittades baserat på
+# override | officiell: '<span>Ingen företagsinformation hittades baserat på
 # e-postadressen eller så är den angivna e-postadressen från en
 # e-postleverantör. Inga krediter har förbrukats.</span>'
 msgid ""

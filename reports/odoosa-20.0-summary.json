@@ -1,25 +1,25 @@
 {
   "edition": "20.0",
-  "generated": "2026-11-30 05:34",
+  "generated": "2026-12-07 05:34",
   "totals": {
-    "override": 612,
-    "converged": 594,
-    "conflict": 4,
+    "override": 602,
+    "converged": 343,
+    "conflict": 14,
     "new-correct": 0,
     "new-corrected": 0,
     "new-ours": 0,
-    "new-manual": 38,
+    "new-manual": 33,
     "flagged": 0,
-    "removed": 18,
-    "noop": 62786
+    "removed": 11,
+    "noop": 63064
   },
   "delta": {
-    "override": -21,
-    "converged": 594,
-    "conflict": 4,
-    "new-manual": 38,
-    "removed": 18,
-    "noop": -595
+    "override": -10,
+    "converged": -251,
+    "conflict": 10,
+    "new-manual": -5,
+    "removed": -7,
+    "noop": 278
   },
   "top_modules": [
     {
@@ -28,27 +28,27 @@
     },
     {
       "module": "account",
-      "count": 96
+      "count": 91
     },
     {
       "module": "website",
-      "count": 38
+      "count": 39
     },
     {
       "module": "base",
       "count": 23
     },
     {
-      "module": "point_of_sale",
-      "count": 20
+      "module": "mass_mailing_themes",
+      "count": 18
     },
     {
       "module": "account_peppol",
-      "count": 18
+      "count": 17
     },
     {
-      "module": "mass_mailing_themes",
-      "count": 18
+      "module": "point_of_sale",
+      "count": 16
     },
     {
       "module": "hr",
@@ -61,207 +61,182 @@
   },
   "conflicts": [
     {
-      "module": "crm_iap_enrich",
+      "module": "account",
+      "count": 10
+    },
+    {
+      "module": "account_peppol",
       "count": 1
     },
     {
-      "module": "hr_expense",
-      "count": 2
-    },
-    {
-      "module": "payment_dpo",
-      "count": 1
+      "module": "crm",
+      "count": 3
     }
   ],
   "new": [
     {
       "module": "account",
-      "msgid": "Auto-posting enabled: %(auto_post_name)s. Next accounting date: %(move_date)s.",
+      "msgid": "EU OSS tax mapping has been successfully activated and updated.",
       "translation": ""
     },
     {
-      "module": "account",
-      "msgid": "Default Purchase Tax must be a tax with 'Purchases' type.",
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve a partner corresponding to '%s' with the same endpoint. A new",
       "translation": ""
     },
     {
-      "module": "account",
-      "msgid": "Default Sale Tax must be a tax with 'Sales' type.",
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve the tax for line '%(line)s': a new tax '%(tax_name)s' was cre",
       "translation": ""
     },
     {
-      "module": "account",
-      "msgid": "Sanitized Bank Account Number",
+      "module": "account_edi_ubl_cii",
+      "msgid": "Could not retrieve the tax: %(amount)s %% for the document level allowance/charg",
       "translation": ""
     },
     {
-      "module": "account",
-      "msgid": "The recurrence will end on %(date)s (included).",
+      "module": "account_tax_python",
+      "msgid": "Compute the amount of the tax.\n\n:param base: float, actual amount on which the t",
       "translation": ""
     },
     {
-      "module": "account",
-      "msgid": "This move is configured to be posted automatically at the accounting date: %(dat",
+      "module": "google_address_autocomplete",
+      "msgid": "(irreversible, change the API key afterwards to the new one)",
       "translation": ""
     },
     {
-      "module": "account_peppol",
-      "msgid": "There was an error while importing the bill, you can find attached the incoming ",
+      "module": "google_address_autocomplete",
+      "msgid": "<i class=\"oi\" data-icon=\"east\"/>\n                            Enable the Places A",
       "translation": ""
     },
     {
-      "module": "calendar",
-      "msgid": "Pick a date and time",
+      "module": "google_address_autocomplete",
+      "msgid": "<i class=\"oi\" data-icon=\"east\"/>\n                            Get an API key",
       "translation": ""
     },
     {
-      "module": "hr_holidays",
-      "msgid": "%(success_count)s time off request(s) created successfully.",
+      "module": "google_address_autocomplete",
+      "msgid": "<i class=\"oi\" data-icon=\"east\"/>\n                            Set up a Google Pro",
       "translation": ""
     },
     {
-      "module": "hr_holidays",
-      "msgid": "<i class=\"oi\" data-icon=\"arrow_forward\" aria-label=\"to\" title=\"To\"/>",
+      "module": "google_address_autocomplete",
+      "msgid": "Google Places Use Api New",
       "translation": ""
     },
     {
-      "module": "hr_holidays",
-      "msgid": "External ID",
+      "module": "google_address_autocomplete",
+      "msgid": "Only administrators can switch to the Places API (New).",
       "translation": ""
     },
     {
-      "module": "hr_holidays",
-      "msgid": "Time Off Generated",
+      "module": "google_address_autocomplete",
+      "msgid": "Switch to the new one",
       "translation": ""
     },
     {
-      "module": "hr_work_entry",
-      "msgid": "Birth Leave (days 1-3)",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Birth Leave (days 4-20)",
+      "module": "google_address_autocomplete",
+      "msgid": "This API is deprecated.",
       "translation": ""
     },
     {
       "module": "hr_work_entry",
-      "msgid": "Default: Work",
+      "msgid": "Public holiday during temp. unemployment",
       "translation": ""
     },
     {
       "module": "hr_work_entry",
-      "msgid": "Educational leave",
+      "msgid": "Sick Time Off (50% Paid)",
       "translation": ""
     },
     {
-      "module": "hr_work_entry",
-      "msgid": "European Leave",
+      "module": "html_editor",
+      "msgid": "Logout",
       "translation": ""
     },
     {
-      "module": "hr_work_entry",
-      "msgid": "Flemish Training Leave",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Foster Care Leave",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Industrial accident (31d-6m)",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Strike Absence",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Time Credit",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Unpaid Compensatory Rest",
-      "translation": ""
-    },
-    {
-      "module": "hr_work_entry",
-      "msgid": "Unpaid Leave",
-      "translation": ""
-    },
-    {
-      "module": "loyalty",
-      "msgid": "%s (copy)",
+      "module": "im_livechat",
+      "msgid": "My chats",
       "translation": ""
     },
     {
       "module": "mail",
-      "msgid": "Translation service unavailable",
+      "msgid": "Only administrators can modify 'model', 'res_id' and 'message_type' fields.",
       "translation": ""
     },
     {
-      "module": "partnership",
-      "msgid": "Partners Label",
+      "module": "mail",
+      "msgid": "Show %(count)s more",
       "translation": ""
     },
     {
-      "module": "point_of_sale",
-      "msgid": "Are you sure you want to cancel the ongoing payment?",
+      "module": "mail",
+      "msgid": "The call invitation must belong to the member's channel.",
       "translation": ""
     },
     {
-      "module": "point_of_sale",
-      "msgid": "Are you sure you want to force the ongoing payment?",
+      "module": "mail",
+      "msgid": "You cannot post on this record.",
       "translation": ""
     },
     {
-      "module": "point_of_sale",
-      "msgid": "This order is being cancelled, please wait a moment.",
+      "module": "project",
+      "msgid": "Milestones Reached",
       "translation": ""
     },
     {
-      "module": "point_of_sale",
-      "msgid": "This order is currently syncing, please wait a moment before cancelling it.",
+      "module": "project",
+      "msgid": "Next Milestone",
       "translation": ""
     },
     {
-      "module": "product_matrix",
-      "msgid": "%(products)s have more than %(limit)s attribute combinations and cannot be selec",
+      "module": "resource",
+      "msgid": "Work time rate versus the full time working schedule: above 100 % when working m",
       "translation": ""
     },
     {
-      "module": "product_matrix",
-      "msgid": "Too many combinations",
+      "module": "website",
+      "msgid": "Please select at least one option.",
       "translation": ""
     },
     {
-      "module": "project_mrp_account",
-      "msgid": "[EXTRA COST] %s",
+      "module": "website_address_autocomplete",
+      "msgid": "(irreversible, change the API key afterwards to the new one)",
       "translation": ""
     },
     {
-      "module": "project_timesheet_holidays",
-      "msgid": "Publisher Warranty Contract",
+      "module": "website_address_autocomplete",
+      "msgid": "<i class=\"oi\" data-icon=\"east\"/>\n                            Enable the Places A",
       "translation": ""
     },
     {
-      "module": "sale_margin",
-      "msgid": "You cannot change the margin of a line with a 100% discount.",
+      "module": "website_address_autocomplete",
+      "msgid": "<i class=\"oi\" data-icon=\"east\"/>\n                            Get an API key",
       "translation": ""
     },
     {
-      "module": "web_hierarchy",
-      "msgid": "The hierarchy cannot display more than %s records. Try to refine your search cri",
+      "module": "website_address_autocomplete",
+      "msgid": "<i class=\"oi\" data-icon=\"east\"/>\n                            Set up a Google Pro",
       "translation": ""
     },
     {
-      "module": "website_partner",
-      "msgid": "User",
+      "module": "website_address_autocomplete",
+      "msgid": "Only administrators can switch to the Places API (New).",
+      "translation": ""
+    },
+    {
+      "module": "website_address_autocomplete",
+      "msgid": "Switch to the new one",
+      "translation": ""
+    },
+    {
+      "module": "website_address_autocomplete",
+      "msgid": "This API is deprecated.",
+      "translation": ""
+    },
+    {
+      "module": "website_address_autocomplete",
+      "msgid": "Website Google Places Use Api New",
       "translation": ""
     }
   ],

@@ -179,9 +179,9 @@ msgid "Company"
 msgstr "Bolag"
 
 #. module: account_peppol
-# override | officiell: 'Företagets namn'
+# conflict | officiell: 'Företagsnamn'
 msgid "Company Name"
-msgstr "Bolagets namn"
+msgstr "Bolagsnamn"
 
 #. module: account_peppol
 # override | officiell: 'Om du inte är momspliktig, bör du inte ha ett angivet
