@@ -1,18 +1,18 @@
-# odoosa-report — 19.0 — 2026-12-07 05:33
+# odoosa-report — 19.0 — 2026-12-14 05:32
 
-**Totalt:** {'override': 768, 'converged': 82, 'conflict': 10, 'new-correct': 0, 'new-corrected': 0, 'new-ours': 0, 'new-manual': 26, 'flagged': 0, 'removed': 4, 'noop': 60037}
+**Totalt:** {'override': 778, 'converged': 1, 'conflict': 0, 'new-correct': 0, 'new-corrected': 0, 'new-ours': 0, 'new-manual': 14, 'flagged': 0, 'removed': 4, 'noop': 60140}
 
 ## account
-- override: 81
-- converged 🎉: 77
-- conflict ⚠️: 10
+- override: 91
+- converged 🎉: 0
+- conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 3013
+- oförändrad: 3091
   · [override] . The journal entries need to be computed by Odoo before bei → '. Beloppen i verifikationerna måste berä'
   · [override] A Ledger group name must be unique per company. → 'Namnet på en huvudboksgrupp måste vara u'
   · [override] A fiscal position with a foreign VAT already exists in this  → 'En skatteområde med momsregistrering i u'
@@ -51,9 +51,8 @@
   · [override] Default Incoterm of your company → 'Standard incotermer för bolaget'
   · [override] Default on whether the sales price used on the product and i → 'Standard om huruvida det försäljningspri'
   · [override] Define which company can select the multi-ledger in report f → 'Ange vilket bolag som kan välja flerbola'
-  · [ny] EU OSS tax mapping has been successfully activated and updated. → ''
-  · [conflict] Entries can only be created for a single company at a time. → 'Verifikationer kan endast skapas för ett'
-  · [conflict] Entries don't belong to the same company: %s → 'Följande verifikation tillhör inte samma'
+  · [override] Entries can only be created for a single company at a time. → 'Verifikationer kan endast skapas för ett'
+  · [override] Entries don't belong to the same company: %s → 'Följande verifikation tillhör inte samma'
   · [override] Expenses made for the repair and maintenance of company cars → 'Kostnader för reparationer och underhåll'
   · [override] Fiscal Country Code of the Company → 'Bolagets skatterättsliga hemvistkod'
   · [override] Fiscal Localization → 'Skatteområde'
@@ -80,32 +79,32 @@
   · [override] The code must be set for every company to which this account → 'Koden måste anges för varje bolag som de'
   · [override] The company this distribution line belongs to. → 'Det bolag som denna fördelningsrad är ko'
   · [override] The country to use the tax reports from for this company → 'Landet från vilket skatterapporter ska a'
-  · [conflict] The entry is using accounts (%(accounts_codes_names)s) from  → 'Verifikationen använder sig av följande '
+  · [override] The entry is using accounts (%(accounts_codes_names)s) from  → 'Verifikationen använder sig av följande '
   · [override] The entry is using taxes (%(tax_names)s) from a different co → 'Verifikationen använder skatter (%(tax_n'
   · [override] The following accounts must be assigned to at least one comp → 'Följande konton måste vara kopplade till'
   · [override] The holder of a journal's bank account must be the company ( → 'Den angivna kontoinnehavaren för en jour'
-  · [conflict] The journal entry containing the initial balance of all this → 'Verifikationen som innehåller ingående s'
+  · [override] The journal entry containing the initial balance of all this → 'Verifikationen som innehåller ingående s'
   · [override] The partners of the journal's company and the related bank a → 'Uppgifterna som angivits om de partners '
   · [override] The residual amount on a journal item expressed in its curre → 'Det återstående beloppet för en verifika'
   · [override] The residual amount on a journal item expressed in the compa → 'Det återstående beloppet för en verifika'
   · [override] The tax ID of your company in the region mapped by this fisc → 'Skatteregistreringsnumret för ditt bolag'
   · [override] There is no tax cash basis journal defined for the '%s' comp → 'Det finns ingen skattejournal enligt kon'
-  · [conflict] This entry contains one or more taxes that are incompatible  → 'Den här verifikationen innehåller en ell'
+  · [override] This entry contains one or more taxes that are incompatible  → 'Den här verifikationen innehåller en ell'
   · [override] Use Company Selector → 'Använd bolagsväljare'
   · [override] We can't leave this document without any company. Please sel → 'Vi kan inte låta det här dokument vara u'
   · [override] We cannot find a chart of accounts for this company, you sho → 'Vi kan inte hitta bolagets kontoplan, du'
   · [override] You can't change the company of your journal since there are → 'Det är inte möjligt att byta journalens '
-  · [conflict] You can't change the company of your tax since there are som → 'Det är inte möjligt att byta skattens an'
+  · [override] You can't change the company of your tax since there are som → 'Det är inte möjligt att byta skattens an'
   · [override] You can't create a new payment without an outstanding paymen → 'Det är inte möjligt att skapa en ny beta'
-  · [conflict] You can't create payments for entries belonging to different → 'Det är inte möjligt att skapa betalninga'
+  · [override] You can't create payments for entries belonging to different → 'Det är inte möjligt att skapa betalninga'
   · [override] You can't unlink this company from this account since there  → 'Det är inte möjligt att koppla bort det '
   · [override] You cannot change the currency of the company since some jou → 'Det är inte möjligt att ändra bolagets v'
   · [override] You cannot use this wizard on journal entries belonging to d → 'Det är inte möjligt att använda den här '
   · [override] You do not have the right to perform this operation as you d → 'Du har inte behörighet att genomföra den'
-  · [conflict] You have to configure the 'Exchange Gain or Loss Journal' in → "Du bör ange en journal för 'vinst eller "
+  · [override] You have to configure the 'Exchange Gain or Loss Journal' in → "Du bör ange en journal för 'vinst eller "
   · [override] You must specify the Profit Account (company dependent) → 'Du måste ange ett vinstkonto (beroende p'
-  · [conflict] You should configure the 'Gain Exchange Rate Account' in you → "Du bör ange ett 'konto för vinst vid val"
-  · [conflict] You should configure the 'Loss Exchange Rate Account' in you → "Du bör ange ett 'konto för förluster vid"
+  · [override] You should configure the 'Gain Exchange Rate Account' in you → "Du bör ange ett 'konto för vinst vid val"
+  · [override] You should configure the 'Loss Exchange Rate Account' in you → "Du bör ange ett 'konto för förluster vid"
 ## account_add_gln
 - override: 0
 - converged 🎉: 0
@@ -172,17 +171,14 @@
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 4
+- ny (manuell): 1
 - flagged 🚫: 0
-- borttagen: 3
-- oförändrad: 346
-  · [ny] %s should have a CVR number in the Company ID field. → ''
+- borttagen: 1
+- oförändrad: 349
   · [override] %s should have a valid KBO/BCE number in the Company ID fiel → '%s bör ha ett giltigt KBO/BCE-nummer ang'
   · [override] Companies → 'Bolag'
-  · [ny] Could not retrieve the tax for line '%(line)s': a new tax '%(tax_name) → ''
-  · [ny] Could not retrieve the tax: %(amount)s %% for the document level allow → ''
-  · [ny] Luxembourg Register of legal persons → ''
   · [override] Please fill in your company's VAT or Peppol Address to gener → 'Vänligen fyll i bolagets momsregistrerin'
+  · [ny] Slovakia DIČ (Tax identification number) → ''
 ## account_fleet
 - override: 0
 - converged 🎉: 0
@@ -225,10 +221,10 @@
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 6
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 372
+- borttagen: 2
+- oförändrad: 370
   · [override] <table border="0" cellpadding="0" cellspacing="0" style="pad → '<table border="0" cellpadding="0" cellsp'
   · [override] Active Parent Company → 'Aktivt överordnat bolag'
   · [override] Active Parent Company Name → 'Namn på aktivt överordnat bolag'
@@ -236,6 +232,7 @@
   · [override] Company → 'Bolag'
   · [override] Company Name → 'Bolagets namn'
   · [override] Company information → 'Bolagsinformation'
+  · [ny] Contact email is required. → ''
   · [override] If you are not subject to VAT, you should not have a VAT num → 'Om du inte är momspliktig, bör du inte h'
   · [override] Is Branch Company → 'Är en filial av ett bolag'
   · [override] Parent Company → 'Överordnat bolag'
@@ -243,13 +240,18 @@
   · [override] Peppol Parent Company → 'Peppol överordnat bolag'
   · [override] Peppol Parent Company Name → 'Peppol namn på överordnat bolag'
   · [override] Peppol Use Parent Company → 'Peppol använd överordnat bolag'
+  · [ny] Please ask your administrator to activate this module. → ''
   · [override] Please select a country for your company. → 'Vänligen välj ett land för ditt bolag.'
   · [override] Register this company on peppol → 'Registrera bolaget hos peppol'
   · [override] Selected Company → 'Utvalda bolag'
   · [override] Send from parent company → 'Skicka från överordnat bolag'
+  · [ny] The module was not found. Please update the app list first. → ''
+  · [ny] You are about to register with the main company. Use another %s to reg → ''
+  · [ny] You are about to register with your Slovak VAT (IČ DPH). Make sure you → ''
   · [override] You are about to register with your VAT number. Make sure yo → 'Du är på väg att använda ett momsregistr'
   · [override] You confirm that you are authorized to register this company → 'Du bekräftar att du har behörighet att r'
   · [override] Your company is already registered on an Access Point (%s) f → 'Ditt bolag är redan registrerat på en Åt'
+  · [ny] Your company is located in Slovakia. To send and receive invoices via  → ''
   · [override] [PEPPOL-EN16931-R020] An electronic address (EAS) must be pr → '[PEPPOL-EN16931-R020] En digital adress '
 ## account_peppol_advanced_fields
 - override: 0
@@ -333,7 +335,7 @@
   · [override] Company → 'Bolag'
 ## analytic
 - override: 4
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -341,7 +343,7 @@
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 157
+- oförändrad: 158
   · [override] Company → 'Bolag'
   · [override] Select a company for which the analytic distribution will be → 'Välj ett bolag för vilket den objektdist'
   · [override] You can't change the company of an analytic account that alr → 'Du kan inte ändra bolaget för ett objekt'
@@ -518,7 +520,7 @@
 - oförändrad: 40
 ## base
 - override: 99
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -526,7 +528,7 @@
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 6469
+- oförändrad: 6470
   · [override] 
 
 Austrian charts of accounts (Einheitskontenrahmen 2010).
@@ -1419,21 +1421,10 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 8
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 19
-  · [ny] (irreversible, change the API key afterwards to the new one) → ''
-  · [ny] <i class="oi oi-arrow-right"/>
-                            Enable the  → ''
-  · [ny] <i class="oi oi-arrow-right"/>
-                            Get an API  → ''
-  · [ny] <i class="oi oi-arrow-right"/>
-                            Set up a Go → ''
-  · [ny] Google Places Use Api New → ''
-  · [ny] Only administrators can switch to the Places API (New). → ''
-  · [ny] Switch to the new one → ''
-  · [ny] This API is deprecated. → ''
+- oförändrad: 27
 ## google_calendar
 - override: 0
 - converged 🎉: 0
@@ -1525,15 +1516,16 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - oförändrad: 6
 ## hr_expense
 - override: 9
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 2
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 391
+- oförändrad: 392
+  · [ny] All expenses must be in Submitted or Approved state to perform this ac → ''
   · [override] Companies → 'Bolag'
   · [override] Company → 'Bolag'
   · [override] Payment method allowed for expenses paid by company. → 'Tillåten betalningsmetod för kostnader s'
@@ -1543,6 +1535,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
   · [override] The company's default journal used when an employee expense  → 'Bolagets standardjournal som används när'
   · [override] The payment method used when the expense is paid by the comp → 'Betalningsmetoden som används när utlägg'
   · [override] When the cost of an expense product is different than 0, the → 'När kostnaden för en utläggsprodukt skil'
+  · [ny] You can not submit an expense that's not in 'draft' state. → ''
 ## hr_fleet
 - override: 2
 - converged 🎉: 0
@@ -1574,15 +1567,14 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
-- borttagen: 1
-- oförändrad: 847
+- borttagen: 0
+- oförändrad: 848
   · [override] Allow to create requests in batchs:
 - By Employee: for a spe → 'Tillåt att skapa förfrågningar i batcher'
   · [override] Company → 'Bolag'
   · [override] Employee Company → 'Anställda Bolag'
-  · [ny] Maximum negative balance allowed, in the unit of this time-off type. → ''
   · [override] There is no employee set on the time off. Please make sure y → 'Det finns ingen anställd som är inställd'
   · [override] e.g. Extra recuperation, Company unavailability, ... → 't.ex. extra återhämtning, bolaget är int'
 ## hr_holidays_attendance
@@ -1973,19 +1965,16 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 3
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 2088
-  · [ny] Attachment not found → ''
+- oförändrad: 2091
   · [override] Companies → 'Bolag'
   · [override] Companies using this domain as default for sending mails → 'Bolag som använder denna domän som stand'
   · [override] Company → 'Bolag'
-  · [ny] The call invitation must belong to the member's channel. → ''
   · [override] The records must belong to the same company. → 'Posterna måste tillhöra samma bolag.'
   · [override] We could not create alias %(alias_name)s because domain %(al → 'Vi kunde inte skapa alias %(alias_name)s'
   · [override] We could not create alias %(alias_name)s because domain %(al → 'Vi kunde inte skapa alias %(alias_name)s'
-  · [ny] You are not allowed to delete this attachment. → ''
   · [override] You cannot delete those groups, as the Whole Company group i → 'Du kan inte ta bort dessa grupper, efter'
 ## mail_bot
 - override: 0
@@ -2696,17 +2685,19 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - oförändrad: 64
 ## point_of_sale
 - override: 18
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 2
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 1773
+- oförändrad: 1774
   · [override] All available pricelists must be in the same currency as the → 'Alla tillgängliga prislistor måste vara '
   · [override] All payment methods must be in the same currency as the Sale → 'Alla betalningsmetoder måste vara i samm'
+  · [ny] Are you sure you want to cancel the ongoing payment? → ''
+  · [ny] Are you sure you want to force the ongoing payment? → ''
   · [override] Choose a specific fiscal position at the order depending on  → 'Välj en specifik skatteområde vid bestäl'
   · [override] Companies → 'Bolag'
   · [override] Company → 'Bolag'
@@ -3450,15 +3441,14 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 581
+- oförändrad: 582
   · [override] Companies → 'Bolag'
   · [override] Company → 'Bolag'
   · [override] Company Currency → 'Bolagets valuta'
   · [override] Default on whether the sales price used on the product and i → 'Standard om huruvida det försäljningspri'
-  · [ny] Failed to send the email. → ''
   · [override] Put an address if you want to deliver directly from the vend → 'Ange en adress om du vill leverera direk'
   · [override] Technical field to filter the available taxes depending on t → 'Tekniskt fält för att filtrera de tillgä'
   · [override] This analysis allows you to easily check and analyse your co → 'Med denna analys kan du enkelt kontrolle'
@@ -3862,10 +3852,14 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 2
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 143
+- borttagen: 1
+- oförändrad: 142
+  · [ny] Blue: Not Delivered/Started
+            Orange: Partially Delivered
+   → ''
+  · [ny] Cancelled → ''
   · [override] Companies → 'Bolag'
   · [override] You must have a warehouse for line using a delivery in diffe → 'Du måste ha ett lager för linje som anvä'
 ## sale_stock_margin
@@ -4171,7 +4165,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - oförändrad: 25
 ## stock
 - override: 17
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4179,7 +4173,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 1791
+- oförändrad: 1792
   · [override] Changing the company of this record is forbidden at this poi → 'Det är inte tillåtet att ändra bolaget p'
   · [override] Companies → 'Bolag'
   · [override] Company → 'Bolag'
@@ -4217,7 +4211,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
   · [override] Technical field to correctly show the currently selected com → 'Tekniskt fält för att korrekt visa det v'
 ## stock_delivery
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4225,7 +4219,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 100
+- oförändrad: 99
 ## stock_dropshipping
 - override: 1
 - converged 🎉: 0
@@ -4362,7 +4356,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 1
 - flagged 🚫: 0
 - borttagen: 0
 - oförändrad: 4364
@@ -4380,6 +4374,7 @@ Odoo's <a  → 'Odoo Point of Sale\n---------------------'
   · [override] Company tagline, which is included in a printed document's h → 'Bolagets slogan, som inkluderas i ett tr'
   · [override] Contains the company address. → 'Innehåller bolagets adress.'
   · [override] Contains the company details. → 'Innehåller uppgifter om bolaget.'
+  · [ny] No data found for this record. → ''
   · [override] Values set here are company-specific. → 'Värden som anges här är bolagsspecifika.'
 ## web_hierarchy
 - override: 0
@@ -4886,21 +4881,10 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 8
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 10
-  · [ny] (irreversible, change the API key afterwards to the new one) → ''
-  · [ny] <i class="oi oi-arrow-right"/>
-                            Enable the  → ''
-  · [ny] <i class="oi oi-arrow-right"/>
-                            Get an API  → ''
-  · [ny] <i class="oi oi-arrow-right"/>
-                            Set up a Go → ''
-  · [ny] Only administrators can switch to the Places API (New). → ''
-  · [ny] Switch to the new one → ''
-  · [ny] This API is deprecated. → ''
-  · [ny] Website Google Places Use Api New → ''
+- oförändrad: 18
 ## website_sale_collect
 - override: 0
 - converged 🎉: 0

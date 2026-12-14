@@ -179,7 +179,7 @@ msgid "Company"
 msgstr "Bolag"
 
 #. module: account_peppol
-# conflict | officiell: 'Företagsnamn'
+# override | officiell: 'Företagsnamn'
 msgid "Company Name"
 msgstr "Bolagsnamn"
 

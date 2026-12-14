@@ -373,7 +373,7 @@ msgid "Lead Enrichment"
 msgstr "Berika kundämnen"
 
 #. module: crm
-# conflict | officiell: 'Lead-generering'
+# override | officiell: 'Lead-generering'
 msgid "Lead Generation"
 msgstr "Kundämne-generering"
 
@@ -478,7 +478,7 @@ msgid "Leads Count"
 msgstr "Antal kundämnen"
 
 #. module: crm
-# conflict | officiell: 'Lead-generering'
+# override | officiell: 'Lead-generering'
 msgid "Leads Generation"
 msgstr "Kundämne-generering"
 
@@ -505,7 +505,7 @@ msgid "Leads that are not assigned"
 msgstr "Otilldelade kundämnen"
 
 #. module: crm
-# conflict | officiell: 'Leads/Möjligheter'
+# override | officiell: 'Leads/Möjligheter'
 msgid "Leads/Opportunities"
 msgstr "Kundämnen/Möjligheter"
 

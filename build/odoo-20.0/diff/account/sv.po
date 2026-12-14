@@ -255,13 +255,13 @@ msgid "Enable multi company consolidation"
 msgstr "Aktivera konsolidering mellan flera bolag"
 
 #. module: account
-# conflict | officiell: 'Verifikationer kan endast skapas för ett företag åt
+# override | officiell: 'Verifikationer kan endast skapas för ett företag åt
 # gången.'
 msgid "Entries can only be created for a single company at a time."
 msgstr "Verifikationer kan endast skapas för ett bolag åt gången."
 
 #. module: account
-# conflict | officiell: 'Följande verifikation tillhör inte samma företag: %s'
+# override | officiell: 'Följande verifikation tillhör inte samma företag: %s'
 msgid "Entries don't belong to the same company: %s"
 msgstr "Följande verifikation tillhör inte samma bolag: %s"
 
@@ -445,7 +445,7 @@ msgid "The country to use the tax reports from for this company"
 msgstr "Landet från vilket skatterapporter ska användas för detta bolag"
 
 #. module: account
-# conflict | officiell: 'Verifikationen använder sig av följande konton
+# override | officiell: 'Verifikationen använder sig av följande konton
 # (%(accounts_codes_names)s) från ett annat företag.'
 msgid ""
 "The entry is using accounts (%(accounts_codes_names)s) from a different "
@@ -479,7 +479,7 @@ msgstr ""
 "(%s)."
 
 #. module: account
-# conflict | officiell: 'Verifikationen som innehåller ingående saldon för
+# override | officiell: 'Verifikationen som innehåller ingående saldon för
 # alla företagets konton.'
 msgid ""
 "The journal entry containing the initial balance of all this company's "
@@ -560,7 +560,7 @@ msgstr ""
 "bolag."
 
 #. module: account
-# conflict | officiell: 'Den här verifikationen innehåller en eller flera
+# override | officiell: 'Den här verifikationen innehåller en eller flera
 # skatter som är oförenliga med ditt skatteområde. Kontrollera företagets
 # skatterättsliga hemvist i företagets inställningar samt inställningarna för
 # skatter.'
@@ -610,7 +610,7 @@ msgstr ""
 "redan har aktiva verifikationer."
 
 #. module: account
-# conflict | officiell: 'Det är inte möjligt att byta skattens angivna företag
+# override | officiell: 'Det är inte möjligt att byta skattens angivna företag
 # eftersom journalen redan har aktiva verifikationer.'
 msgid ""
 "You can't change the company of your tax since there are some journal items "
@@ -634,7 +634,7 @@ msgstr ""
 "för betalningsmetoden %(payment_method)s i journalen %(journal)s."
 
 #. module: account
-# conflict | officiell: 'Det är inte möjligt att skapa betalningar för
+# override | officiell: 'Det är inte möjligt att skapa betalningar för
 # verifikationer som tillhör olika företag.'
 msgid ""
 "You can't create payments for entries belonging to different companies."
@@ -691,7 +691,7 @@ msgstr ""
 "åtkomst till följande bolag: %s."
 
 #. module: account
-# conflict | officiell: "Du bör ange en journal för 'vinst eller förlust vid
+# override | officiell: "Du bör ange en journal för 'vinst eller förlust vid
 # valutaomvandling' i företagets inställningar för att automatiskt hantera
 # bokföringen av verifikationer relaterade till växelskillnader."
 msgid ""
@@ -704,7 +704,7 @@ msgstr ""
 "verifikationer relaterade till växelskillnader."
 
 #. module: account
-# conflict | officiell: "Du bör ange ett 'konto för vinst vid
+# override | officiell: "Du bör ange ett 'konto för vinst vid
 # valutaomvandling' i företagets inställningar för att automatiskt hantera
 # bokföringen av verifikationer relaterade till växelskillnader."
 msgid ""
@@ -717,7 +717,7 @@ msgstr ""
 "relaterade till växelskillnader."
 
 #. module: account
-# conflict | officiell: "Du bör ange ett 'konto för förluster vid
+# override | officiell: "Du bör ange ett 'konto för förluster vid
 # valutaomvandling' i företagets inställningar för att automatiskt hantera
 # bokföringen av verifikationer relaterade till växelkursskillnader."
 msgid ""

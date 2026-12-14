@@ -5,6 +5,11 @@ msgstr ""
 "Language: sv\n"
 
 #. module: base
+# conflict | officiell: 'Företag'
+msgid "Companies"
+msgstr "Bolag"
+
+#. module: base
 # override | officiell: 'Företagslogo'
 msgid "Company Logo"
 msgstr "Bolagslogo"

@@ -1,25 +1,24 @@
 {
   "edition": "19.0",
-  "generated": "2026-12-07 05:33",
+  "generated": "2026-12-14 05:32",
   "totals": {
-    "override": 768,
-    "converged": 82,
-    "conflict": 10,
+    "override": 778,
+    "converged": 1,
+    "conflict": 0,
     "new-correct": 0,
     "new-corrected": 0,
     "new-ours": 0,
-    "new-manual": 26,
+    "new-manual": 14,
     "flagged": 0,
     "removed": 4,
-    "noop": 60037
+    "noop": 60140
   },
   "delta": {
-    "override": -9,
-    "converged": -29,
-    "conflict": 9,
-    "new-manual": 18,
-    "removed": -1,
-    "noop": 33
+    "override": 10,
+    "converged": -81,
+    "conflict": -10,
+    "new-manual": -12,
+    "noop": 103
   },
   "top_modules": [
     {
@@ -32,7 +31,7 @@
     },
     {
       "module": "account",
-      "count": 92
+      "count": 91
     },
     {
       "module": "website",
@@ -40,18 +39,18 @@
     },
     {
       "module": "account_peppol",
-      "count": 22
+      "count": 28
     },
     {
       "module": "mail_plugin",
       "count": 20
     },
     {
-      "module": "mass_mailing_themes",
-      "count": 18
+      "module": "point_of_sale",
+      "count": 20
     },
     {
-      "module": "point_of_sale",
+      "module": "mass_mailing_themes",
       "count": 18
     }
   ],
@@ -59,141 +58,76 @@
     "terms": [],
     "flagged": []
   },
-  "conflicts": [
-    {
-      "module": "account",
-      "count": 10
-    }
-  ],
+  "conflicts": [],
   "new": [
     {
-      "module": "account",
-      "msgid": "EU OSS tax mapping has been successfully activated and updated.",
-      "translation": ""
-    },
-    {
       "module": "account_edi_ubl_cii",
-      "msgid": "%s should have a CVR number in the Company ID field.",
+      "msgid": "Slovakia DIČ (Tax identification number)",
       "translation": ""
     },
     {
-      "module": "account_edi_ubl_cii",
-      "msgid": "Could not retrieve the tax for line '%(line)s': a new tax '%(tax_name)s' was cre",
+      "module": "account_peppol",
+      "msgid": "Contact email is required.",
       "translation": ""
     },
     {
-      "module": "account_edi_ubl_cii",
-      "msgid": "Could not retrieve the tax: %(amount)s %% for the document level allowance/charg",
+      "module": "account_peppol",
+      "msgid": "Please ask your administrator to activate this module.",
       "translation": ""
     },
     {
-      "module": "account_edi_ubl_cii",
-      "msgid": "Luxembourg Register of legal persons",
+      "module": "account_peppol",
+      "msgid": "The module was not found. Please update the app list first.",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "(irreversible, change the API key afterwards to the new one)",
+      "module": "account_peppol",
+      "msgid": "You are about to register with the main company. Use another %s to register with",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Enable the Places API",
+      "module": "account_peppol",
+      "msgid": "You are about to register with your Slovak VAT (IČ DPH). Make sure you register ",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Get an API key",
+      "module": "account_peppol",
+      "msgid": "Your company is located in Slovakia. To send and receive invoices via Peppol, yo",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Set up a Google Proje",
+      "module": "hr_expense",
+      "msgid": "All expenses must be in Submitted or Approved state to perform this action.",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "Google Places Use Api New",
+      "module": "hr_expense",
+      "msgid": "You can not submit an expense that's not in 'draft' state.",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "Only administrators can switch to the Places API (New).",
+      "module": "point_of_sale",
+      "msgid": "Are you sure you want to cancel the ongoing payment?",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "Switch to the new one",
+      "module": "point_of_sale",
+      "msgid": "Are you sure you want to force the ongoing payment?",
       "translation": ""
     },
     {
-      "module": "google_address_autocomplete",
-      "msgid": "This API is deprecated.",
+      "module": "sale_stock",
+      "msgid": "Blue: Not Delivered/Started\n            Orange: Partially Delivered\n            ",
       "translation": ""
     },
     {
-      "module": "hr_holidays",
-      "msgid": "Maximum negative balance allowed, in the unit of this time-off type.",
+      "module": "sale_stock",
+      "msgid": "Cancelled",
       "translation": ""
     },
     {
-      "module": "mail",
-      "msgid": "Attachment not found",
-      "translation": ""
-    },
-    {
-      "module": "mail",
-      "msgid": "The call invitation must belong to the member's channel.",
-      "translation": ""
-    },
-    {
-      "module": "mail",
-      "msgid": "You are not allowed to delete this attachment.",
-      "translation": ""
-    },
-    {
-      "module": "purchase",
-      "msgid": "Failed to send the email.",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "(irreversible, change the API key afterwards to the new one)",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Enable the Places API",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Get an API key",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "<i class=\"oi oi-arrow-right\"/>\n                            Set up a Google Proje",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "Only administrators can switch to the Places API (New).",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "Switch to the new one",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "This API is deprecated.",
-      "translation": ""
-    },
-    {
-      "module": "website_sale_autocomplete",
-      "msgid": "Website Google Places Use Api New",
+      "module": "web",
+      "msgid": "No data found for this record.",
       "translation": ""
     }
   ],

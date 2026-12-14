@@ -1,18 +1,18 @@
-# odoosa-report — 20.0 — 2026-12-07 05:34
+# odoosa-report — 20.0 — 2026-12-14 05:34
 
-**Totalt:** {'override': 602, 'converged': 343, 'conflict': 14, 'new-correct': 0, 'new-corrected': 0, 'new-ours': 0, 'new-manual': 33, 'flagged': 0, 'removed': 11, 'noop': 63064}
+**Totalt:** {'override': 616, 'converged': 383, 'conflict': 1, 'new-correct': 0, 'new-corrected': 0, 'new-ours': 0, 'new-manual': 49, 'flagged': 0, 'removed': 15, 'noop': 63041}
 
 ## account
-- override: 80
-- converged 🎉: 122
-- conflict ⚠️: 10
+- override: 90
+- converged 🎉: 1
+- conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
-- borttagen: 1
-- oförändrad: 3214
+- borttagen: 0
+- oförändrad: 3336
   · [override] . The journal entries need to be computed by Odoo before bei → '. Beloppen i verifikationerna måste berä'
   · [override] A partner cannot have both an individual identifier (%(indiv → 'En partner kan inte ha både en individue'
   · [override] Account %(account)s will be split in %(num_accounts)s, one f → 'Kontot %(account)s kommer att delas upp '
@@ -48,10 +48,9 @@
   · [override] Currency rate from company currency to document currency. → 'Växelkurs vid omvandling från bolagets v'
   · [override] Default Incoterm of your company → 'Standard incotermer för bolaget'
   · [override] Default on whether the sales price used on the product and i → 'Standard om huruvida det försäljningspri'
-  · [ny] EU OSS tax mapping has been successfully activated and updated. → ''
   · [override] Enable multi company consolidation → 'Aktivera konsolidering mellan flera bola'
-  · [conflict] Entries can only be created for a single company at a time. → 'Verifikationer kan endast skapas för ett'
-  · [conflict] Entries don't belong to the same company: %s → 'Följande verifikation tillhör inte samma'
+  · [override] Entries can only be created for a single company at a time. → 'Verifikationer kan endast skapas för ett'
+  · [override] Entries don't belong to the same company: %s → 'Följande verifikation tillhör inte samma'
   · [override] Expenses made for the repair and maintenance of company cars → 'Kostnader för reparationer och underhåll'
   · [override] Fiscal Country Code of the Company → 'Bolagets skatterättsliga hemvistkod'
   · [override] Fiscal Localization → 'Skatteområde'
@@ -77,11 +76,11 @@
   · [override] The bank account of your company is not trusted. Please ask  → 'Bolagets angivna bankkonto är ej betrott'
   · [override] The company this distribution line belongs to. → 'Det bolag som denna fördelningsrad är ko'
   · [override] The country to use the tax reports from for this company → 'Landet från vilket skatterapporter ska a'
-  · [conflict] The entry is using accounts (%(accounts_codes_names)s) from  → 'Verifikationen använder sig av följande '
+  · [override] The entry is using accounts (%(accounts_codes_names)s) from  → 'Verifikationen använder sig av följande '
   · [override] The entry is using taxes (%(tax_names)s) from a different co → 'Verifikationen använder skatter (%(tax_n'
   · [override] The following accounts must be assigned to at least one comp → 'Följande konton måste vara kopplade till'
   · [override] The holder of a journal's bank account must be the company ( → 'Den angivna kontoinnehavaren för en jour'
-  · [conflict] The journal entry containing the initial balance of all this → 'Verifikationen som innehåller ingående s'
+  · [override] The journal entry containing the initial balance of all this → 'Verifikationen som innehåller ingående s'
   · [override] The partners of the journal's company and the related bank a → 'Uppgifterna som angivits om de partners '
   · [override] The residual amount (at date) on a journal item expressed in → 'Det kvarvarande beloppet (vid ett visst '
   · [override] The residual amount on a journal item expressed in its curre → 'Det återstående beloppet för en verifika'
@@ -89,22 +88,22 @@
   · [override] The tax ID of your company in the region mapped by this fisc → 'Skatteregistreringsnumret för ditt bolag'
   · [override] There is no tax cash basis journal defined for the '%s' comp → 'Det finns ingen skattejournal enligt kon'
   · [override] This action is irreversible: the credit/debit cannot be modi → 'Åtgärden är oåterkallelig: kredit/debet '
-  · [conflict] This entry contains one or more taxes that are incompatible  → 'Den här verifikationen innehåller en ell'
+  · [override] This entry contains one or more taxes that are incompatible  → 'Den här verifikationen innehåller en ell'
   · [override] Use Company Selector → 'Använd bolagsväljare'
   · [override] We can't leave this document without any company. Please sel → 'Vi kan inte låta det här dokument vara u'
   · [override] We cannot find a chart of accounts for this company, you sho → 'Vi kan inte hitta bolagets kontoplan, du'
   · [override] You can't change the company of your journal since there are → 'Det är inte möjligt att byta journalens '
-  · [conflict] You can't change the company of your tax since there are som → 'Det är inte möjligt att byta skattens an'
+  · [override] You can't change the company of your tax since there are som → 'Det är inte möjligt att byta skattens an'
   · [override] You can't create a new payment without an outstanding paymen → 'Det är inte möjligt att skapa en ny beta'
-  · [conflict] You can't create payments for entries belonging to different → 'Det är inte möjligt att skapa betalninga'
+  · [override] You can't create payments for entries belonging to different → 'Det är inte möjligt att skapa betalninga'
   · [override] You can't unlink this company from this account since there  → 'Det är inte möjligt att koppla bort det '
   · [override] You cannot change the currency of the company since some jou → 'Det är inte möjligt att ändra bolagets v'
   · [override] You cannot configure the document layout for this company. → 'Det är inte möjligt att konfigurera en d'
   · [override] You cannot use this wizard on journal entries belonging to d → 'Det är inte möjligt att använda den här '
   · [override] You do not have the right to perform this operation as you d → 'Du har inte behörighet att genomföra den'
-  · [conflict] You have to configure the 'Exchange Gain or Loss Journal' in → "Du bör ange en journal för 'vinst eller "
-  · [conflict] You should configure the 'Gain Exchange Rate Account' in you → "Du bör ange ett 'konto för vinst vid val"
-  · [conflict] You should configure the 'Loss Exchange Rate Account' in you → "Du bör ange ett 'konto för förluster vid"
+  · [override] You have to configure the 'Exchange Gain or Loss Journal' in → "Du bör ange en journal för 'vinst eller "
+  · [override] You should configure the 'Gain Exchange Rate Account' in you → "Du bör ange ett 'konto för vinst vid val"
+  · [override] You should configure the 'Loss Exchange Rate Account' in you → "Du bör ange ett 'konto för förluster vid"
 ## account_check_printing
 - override: 1
 - converged 🎉: 0
@@ -159,25 +158,24 @@ This module adds generic features to register an Odoo DB on → 'Den här module
   · [override] This company has an active user already created for this EDI → 'Bolaget har redan en aktiv användare för'
 ## account_edi_ubl_cii
 - override: 4
-- converged 🎉: 0
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 3
+- ny (manuell): 2
 - flagged 🚫: 0
 - borttagen: 2
-- oförändrad: 352
+- oförändrad: 350
   · [override] 
 Electronic invoicing module
 ===========================
 
 Al → 'Modul för digital fakturering\n=========='
+  · [ny] <strong style="color: #495057;">Generated by Odoo.</strong> → ''
   · [override] Company → 'Bolag'
-  · [ny] Could not retrieve a partner corresponding to '%s' with the same endpo → ''
-  · [ny] Could not retrieve the tax for line '%(line)s': a new tax '%(tax_name) → ''
-  · [ny] Could not retrieve the tax: %(amount)s %% for the document level allow → ''
   · [override] Please fill in your company's VAT or Peppol Address to gener → 'Vänligen fyll i bolagets momsregistrerin'
+  · [ny] Slovakia DIČ (Tax identification number) → ''
   · [override] [PEPPOL-EN16931-R020] An electronic address (EAS) must be pr → '[PEPPOL-EN16931-R020] En digital adress '
 ## account_fleet
 - override: 0
@@ -226,33 +224,39 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 17
   · [override] Company → 'Bolag'
 ## account_peppol
-- override: 16
-- converged 🎉: 1
-- conflict ⚠️: 1
+- override: 17
+- converged 🎉: 0
+- conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 6
 - flagged 🚫: 0
-- borttagen: 1
-- oförändrad: 390
+- borttagen: 2
+- oförändrad: 389
   · [override] <table border="0" cellpadding="0" cellspacing="0" style="pad → '<table border="0" cellpadding="0" cellsp'
   · [override] Company → 'Bolag'
-  · [conflict] Company Name → 'Bolagsnamn'
+  · [override] Company Name → 'Bolagsnamn'
+  · [ny] Contact email is required. → ''
   · [override] If you are not subject to VAT, you should not have a VAT num → 'Om du inte är momspliktig, bör du inte h'
   · [override] Parent Company → 'Överordnat bolag'
   · [override] Peppol ID should be different from main company. → 'Peppol-ID bör skilja sig från huvudbolag'
   · [override] Peppol Parent Company → 'Peppol överordnat bolag'
   · [override] Peppol Parent Company Name → 'Peppol namn på överordnat bolag'
   · [override] Peppol Use Parent Company → 'Peppol använd överordnat bolag'
+  · [ny] Please ask your administrator to activate this module. → ''
   · [override] Please fill in the company's routing identification. → 'Vänligen ange bolagets routing-ID.'
   · [override] Please select a country for your company. → 'Vänligen välj ett land för ditt bolag.'
   · [override] Register this company on peppol → 'Registrera bolaget hos peppol'
   · [override] Selected Company → 'Utvalda bolag'
   · [override] Send from parent company → 'Skicka från överordnat bolag'
+  · [ny] The module was not found. Please update the app list first. → ''
+  · [ny] You are about to register with the main company. Use another %s to reg → ''
+  · [ny] You are about to register with your Slovak VAT (IČ DPH). Make sure you → ''
   · [override] You are about to register with your VAT number. Make sure yo → 'Du är på väg att använda ett momsregistr'
   · [override] You confirm that you are authorized to register this company → 'Du bekräftar att du har behörighet att r'
   · [override] Your company is already registered on an Access Point (%s) f → 'Ditt bolag har redan en registrerad acce'
+  · [ny] Your company is located in Slovakia. To send and receive invoices via  → ''
 ## account_qr_code_emv
 - override: 0
 - converged 🎉: 0
@@ -277,18 +281,15 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 10
 ## account_tax_python
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
-- borttagen: 1
+- borttagen: 0
 - oförändrad: 21
-  · [ny] Compute the amount of the tax.
-
-:param base: float, actual amount on w → ''
 ## account_test
 - override: 0
 - converged 🎉: 0
@@ -314,7 +315,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## analytic
 - override: 4
-- converged 🎉: 3
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -322,7 +323,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 157
+- oförändrad: 159
   · [override] Company → 'Bolag'
   · [override] Select a company for which the analytic distribution will be → 'Välj ett bolag för vilket den objektdist'
   · [override] You can't change the company of an analytic account that alr → 'Du kan inte ändra bolaget för ett objekt'
@@ -430,7 +431,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 4
 ## auth_signup
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -438,7 +439,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 92
+- oförändrad: 91
 ## auth_timeout
 - override: 0
 - converged 🎉: 0
@@ -463,7 +464,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 67
 ## auth_totp_mail
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -471,7 +472,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 47
+- oförändrad: 48
 ## auth_totp_portal
 - override: 0
 - converged 🎉: 0
@@ -497,7 +498,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## barcodes_gs1_nomenclature
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -505,18 +506,19 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 42
+- oförändrad: 41
 ## base
 - override: 23
 - converged 🎉: 9
-- conflict ⚠️: 0
+- conflict ⚠️: 1
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 3523
+- oförändrad: 3522
+  · [conflict] Companies → 'Bolag'
   · [override] Company Logo → 'Bolagslogo'
   · [override] Company Name → 'Bolagsnamn'
   · [override] Company Tagline → 'Bolagets slogan'
@@ -564,7 +566,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 169
 ## base_geolocalize
 - override: 0
-- converged 🎉: 11
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -572,7 +574,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 27
+- oförändrad: 37
 ## base_import
 - override: 0
 - converged 🎉: 0
@@ -597,7 +599,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 55
 ## base_install_request
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -605,7 +607,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 35
+- oförändrad: 34
 ## base_report_paper_muncher
 - override: 0
 - converged 🎉: 0
@@ -654,15 +656,16 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] When populating your address book, Odoo provides a list of m → 'När du fyller i din adressbok ger Odoo e'
 ## base_sparse_field
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 1
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 27
+- oförändrad: 28
+  · [ny] Serialized → ''
 ## board
 - override: 0
 - converged 🎉: 0
@@ -687,7 +690,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 32
 ## calendar
 - override: 0
-- converged 🎉: 4
+- converged 🎉: 5
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -695,7 +698,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 528
+- oförändrad: 527
 ## calendar_sms
 - override: 0
 - converged 🎉: 0
@@ -709,7 +712,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 17
 ## certificate
 - override: 1
-- converged 🎉: 18
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -717,7 +720,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 71
+- oförändrad: 89
   · [override] Company → 'Bolag'
 ## cloud_storage
 - override: 0
@@ -754,7 +757,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 16
 ## cloud_storage_migration
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -762,7 +765,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 47
+- oförändrad: 46
 ## contacts
 - override: 0
 - converged 🎉: 0
@@ -775,9 +778,9 @@ Al → 'Modul för digital fakturering\n=========='
 - borttagen: 0
 - oförändrad: 22
 ## crm
-- override: 126
+- override: 129
 - converged 🎉: 2
-- conflict ⚠️: 3
+- conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
@@ -840,7 +843,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Lead Assignment requested by %(user_name)s → 'Tilldelning av kundämne begärd av %(user'
   · [override] Lead Average Capacity → 'Genomsnittlig kapacitet för kundämne'
   · [override] Lead Enrichment → 'Berika kundämnen'
-  · [conflict] Lead Generation → 'Kundämne-generering'
+  · [override] Lead Generation → 'Kundämne-generering'
   · [override] Lead Mining → 'Kundämnegenerering'
   · [override] Lead Properties → 'Egenskaper för kundämne'
   · [override] Lead Scoring Frequency → 'Frekvens för poängsättning av kundämne'
@@ -858,12 +861,12 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Leads Analysis allows you to check different CRM related inf → 'Kundämnesanalys låter dig kontrollera ol'
   · [override] Leads Assigned → 'Tilldelade kundämnen'
   · [override] Leads Count → 'Antal kundämnen'
-  · [conflict] Leads Generation → 'Kundämne-generering'
+  · [override] Leads Generation → 'Kundämne-generering'
   · [override] Leads are the qualification step before the creation of an o → 'Kundämnen är kvalificeringssteget före s'
   · [override] Leads or Opportunities → 'Kundämnen eller möjligheter'
   · [override] Leads that are assigned to me → 'Kundämnen tilldelade mig'
   · [override] Leads that are not assigned → 'Otilldelade kundämnen'
-  · [conflict] Leads/Opportunities → 'Kundämnen/Möjligheter'
+  · [override] Leads/Opportunities → 'Kundämnen/Möjligheter'
   · [override] Leads/Opportunities count → 'Antal kundämnen/möjligheter'
   · [override] Linked partner (optional). Usually created when converting t → 'Länkad kontakt (valfri). Oftast skapad n'
   · [override] Lost Lead → 'Förlorad kundämne'
@@ -930,7 +933,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Enrich opportunity with company data → 'Berika möjlighet med bolagsdata'
 ## crm_iap_mine
 - override: 2
-- converged 🎉: 4
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -938,12 +941,12 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 203
+- oförändrad: 204
   · [override] %(credit_count)d credits will be consumed to find %(company_ → '%(credit_count)d krediter kommer att för'
   · [override] Company Size Max → 'Bolags Maxstorlek'
 ## crm_livechat
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -951,7 +954,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 36
+- oförändrad: 37
 ## crm_mail_plugin
 - override: 0
 - converged 🎉: 0
@@ -965,7 +968,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 12
 ## crm_sale_project
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -973,7 +976,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 19
+- oförändrad: 18
 ## crm_sms
 - override: 0
 - converged 🎉: 0
@@ -999,7 +1002,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## delivery
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1007,7 +1010,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 217
+- oförändrad: 216
   · [override] Company → 'Bolag'
 ## digest
 - override: 2
@@ -1024,7 +1027,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## event
 - override: 5
-- converged 🎉: 2
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1032,7 +1035,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 670
+- oförändrad: 669
   · [override] <i class="oi" data-icon="business" title="Attendee Company"/ → '<i class="oi" data-icon="business" title'
   · [override] <span class="o_event_badge_font_faded">My Placeholder Compan → '<span class="o_event_badge_font_faded">M'
   · [override] Check this for order-level questions (e.g., 'Company Name')  → 'Kontrollera detta för frågor på orderniv'
@@ -1051,6 +1054,17 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 124
 ## event_booth_sale
 - override: 0
+- converged 🎉: 16
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 52
+## event_crm
+- override: 2
 - converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
@@ -1059,18 +1073,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 68
-## event_crm
-- override: 2
-- converged 🎉: 6
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 88
+- oförändrad: 94
   · [override] Company → 'Bolag'
   · [override] Restrict the trigger of this rule to events belonging to a s → 'Begränsa regelns trigger till händelser '
 ## event_crm_sale
@@ -1120,7 +1123,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 15
 ## fleet
 - override: 1
-- converged 🎉: 3
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1128,7 +1131,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 481
+- oförändrad: 484
   · [override] Company → 'Bolag'
 ## fleet_maintenance
 - override: 0
@@ -1143,7 +1146,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 11
 ## gamification
 - override: 3
-- converged 🎉: 2
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1151,7 +1154,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 411
+- oförändrad: 412
   · [override] Set your Company Data → 'Ange dina bolagsuppgifter'
   · [override] Set your Company Logo → 'Ange bolagets logotyp'
   · [override] The target and current value are defined in the company curr → 'Målet och det aktuella värdet definieras'
@@ -1184,21 +1187,10 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 8
+- ny (manuell): 0
 - flagged 🚫: 0
-- borttagen: 2
-- oförändrad: 22
-  · [ny] (irreversible, change the API key afterwards to the new one) → ''
-  · [ny] <i class="oi" data-icon="east"/>
-                            Enable th → ''
-  · [ny] <i class="oi" data-icon="east"/>
-                            Get an AP → ''
-  · [ny] <i class="oi" data-icon="east"/>
-                            Set up a  → ''
-  · [ny] Google Places Use Api New → ''
-  · [ny] Only administrators can switch to the Places API (New). → ''
-  · [ny] Switch to the new one → ''
-  · [ny] This API is deprecated. → ''
+- borttagen: 0
+- oförändrad: 30
 ## google_calendar
 - override: 0
 - converged 🎉: 0
@@ -1234,7 +1226,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 24
 ## hr
 - override: 15
-- converged 🎉: 4
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1242,7 +1234,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 996
+- oförändrad: 998
   · [override] <i class="oi" data-icon="business" role="img" aria-label="Co → '<i class="oi" data-icon="business" role='
   · [override] A user cannot be linked to multiple employees in the same co → 'En användare kan inte länkas till flera '
   · [override] Companies → 'Bolag'
@@ -1272,19 +1264,6 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 10
 ## hr_attendance
 - override: 2
-- converged 🎉: 2
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 381
-  · [override] Company → 'Bolag'
-  · [override] Company Logo → 'Bolagslogo'
-## hr_calendar
-- override: 0
 - converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
@@ -1293,7 +1272,20 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 37
+- oförändrad: 382
+  · [override] Company → 'Bolag'
+  · [override] Company Logo → 'Bolagslogo'
+## hr_calendar
+- override: 0
+- converged 🎉: 0
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 38
 ## hr_calendar_google
 - override: 0
 - converged 🎉: 0
@@ -1307,16 +1299,17 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 9
 ## hr_expense
 - override: 15
-- converged 🎉: 4
+- converged 🎉: 8
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 2
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 432
+- oförändrad: 428
   · [override] <span class="o_stat_text">Journal Entry</span> → '<span class="o_stat_text">Verifikat</spa'
+  · [ny] All expenses must be in Submitted or Approved state to perform this ac → ''
   · [override] Company → 'Bolag'
   · [override] Company Card → 'Bolagskort'
   · [override] Journal Entry → 'Verifikat'
@@ -1331,6 +1324,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Tax amount in company currency → 'Skattebelopp i bolagets valuta'
   · [override] The company's default journal used when an employee expense  → 'Bolagets standardjournal som används när'
   · [override] The payment method used when the expense is paid by the comp → 'Betalningsmetoden som används när utlägg'
+  · [ny] You can not submit an expense that's not in 'draft' state. → ''
 ## hr_fleet
 - override: 0
 - converged 🎉: 0
@@ -1355,22 +1349,24 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 45
 ## hr_holidays
 - override: 4
-- converged 🎉: 2
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 2
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 880
+- borttagen: 2
+- oförändrad: 877
   · [override] Company → 'Bolag'
   · [override] Employee Company → 'Anställda Bolag'
   · [override] There is no employee set on the time off. Please make sure y → 'Det finns ingen anställd som är inställd'
+  · [ny] You can define a time type that will be created to count the amount of → ''
+  · [ny] You can define a time type that will be created to count the amount of → ''
   · [override] e.g. Extra recuperation, Company unavailability, ... → 't.ex. extra återhämtning, bolaget är int'
 ## hr_holidays_attendance
 - override: 1
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1378,7 +1374,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 51
+- oförändrad: 50
   · [override] Company → 'Bolag'
 ## hr_livechat
 - override: 0
@@ -1416,7 +1412,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## hr_recruitment
 - override: 2
-- converged 🎉: 4
+- converged 🎉: 5
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1424,7 +1420,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 583
+- oförändrad: 582
   · [override] Company → 'Bolag'
   · [override] Select the location where the applicant will work. Addresses → 'Välj den ort där den sökande ska arbeta.'
 ## hr_recruitment_skills
@@ -1451,7 +1447,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 7
 ## hr_recruitment_survey
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1459,7 +1455,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 108
+- oförändrad: 107
 ## hr_skills
 - override: 3
 - converged 🎉: 1
@@ -1509,7 +1505,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 20
 ## hr_timesheet
 - override: 4
-- converged 🎉: 1
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1517,7 +1513,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 235
+- oförändrad: 234
   · [override] Company → 'Bolag'
   · [override] The Internal Project of a company should be in that company. → 'Ett bolags interna projekt bör ligga ino'
   · [override] The project, the task and the analytic accounts of the times → 'Projektet, uppgiften och de analytiska k'
@@ -1536,21 +1532,32 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## hr_work_entry
 - override: 1
-- converged 🎉: 0
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 2
+- ny (manuell): 13
 - flagged 🚫: 0
-- borttagen: 1
-- oförändrad: 689
+- borttagen: 0
+- oförändrad: 687
+  · [ny] CL → ''
+  · [ny] Casual Leave → ''
   · [override] Company → 'Bolag'
-  · [ny] Public holiday during temp. unemployment → ''
-  · [ny] Sick Time Off (50% Paid) → ''
+  · [ny] EL → ''
+  · [ny] Earned Leave → ''
+  · [ny] FL → ''
+  · [ny] Funeral Leave → ''
+  · [ny] MLW → ''
+  · [ny] Maternity Leave (Social Security) → ''
+  · [ny] Medical Leave → ''
+  · [ny] Medical Leave - Waiting Days (Half Pay) → ''
+  · [ny] Paternity Leave (Social Security) → ''
+  · [ny] SSL → ''
+  · [ny] Sick Leave (Social Security) → ''
 ## html_builder
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1558,19 +1565,18 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 628
+- oförändrad: 626
 ## html_editor
 - override: 0
-- converged 🎉: 2
+- converged 🎉: 8
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 477
-  · [ny] Logout → ''
+- oförändrad: 472
 ## http_routing
 - override: 0
 - converged 🎉: 0
@@ -1620,16 +1626,15 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## im_livechat
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 506
-  · [ny] My chats → ''
+- oförändrad: 504
 ## l10n_se
 - override: 4
 - converged 🎉: 0
@@ -1658,7 +1663,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 62
 ## loyalty
 - override: 1
-- converged 🎉: 3
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1666,7 +1671,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 367
+- oförändrad: 366
   · [override] Company → 'Bolag'
 ## lunch
 - override: 3
@@ -1692,19 +1697,19 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (vår): 0
 - ny (manuell): 4
 - flagged 🚫: 0
-- borttagen: 1
-- oförändrad: 2515
+- borttagen: 0
+- oförändrad: 2519
   · [override] A place to connect and exchange news with colleagues across  → 'Ett ställe där man kan knyta samman med '
+  · [ny] Attachment not found → ''
   · [override] Companies → 'Bolag'
   · [override] Companies using this domain as default for sending mails → 'Bolag som använder denna domän som stand'
   · [override] Company → 'Bolag'
-  · [ny] Only administrators can modify 'model', 'res_id' and 'message_type' fi → ''
-  · [ny] Show %(count)s more → ''
-  · [ny] The call invitation must belong to the member's channel. → ''
+  · [ny] Mark as read → ''
+  · [ny] Open document → ''
   · [override] The records must belong to the same company. → 'Posterna måste tillhöra samma bolag.'
   · [override] We could not create alias %(alias_name)s because domain %(al → 'Vi kunde inte skapa alias %(alias_name)s'
   · [override] We could not create alias %(alias_name)s because domain %(al → 'Vi kunde inte skapa alias %(alias_name)s'
-  · [ny] You cannot post on this record. → ''
+  · [ny] You are not allowed to delete this attachment. → ''
 ## mail_bot
 - override: 0
 - converged 🎉: 0
@@ -1729,7 +1734,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 3
 ## mail_group
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1737,7 +1742,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 265
+- oförändrad: 266
 ## mail_plugin
 - override: 0
 - converged 🎉: 0
@@ -1762,18 +1767,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 43
 ## mail_tracking_mass_mailing
 - override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 11
-## mail_tracking_sms
-- override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1782,6 +1776,17 @@ Al → 'Modul för digital fakturering\n=========='
 - flagged 🚫: 0
 - borttagen: 0
 - oförändrad: 10
+## mail_tracking_sms
+- override: 0
+- converged 🎉: 1
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 9
 ## maintenance
 - override: 1
 - converged 🎉: 1
@@ -1796,7 +1801,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## marketing_card
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -1804,7 +1809,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 223
+- oförändrad: 222
 ## marketing_card_event
 - override: 0
 - converged 🎉: 0
@@ -2008,7 +2013,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 45
 ## mrp
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 11
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2016,7 +2021,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 1164
+- oförändrad: 1154
   · [override] Company → 'Bolag'
 ## mrp_account
 - override: 1
@@ -2076,7 +2081,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 12
 ## mrp_subcontracting
 - override: 3
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2084,7 +2089,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 98
+- oförändrad: 97
   · [override] Company → 'Bolag'
   · [override] In order to manage stock accurately, subcontracting location → 'För att kunna hantera lager på ett korre'
   · [override] You cannot alter the company's subcontracting location → 'Du kan inte ändra bolagets plats för und'
@@ -2146,7 +2151,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 2
 ## mysubscription
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2154,7 +2159,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 61
+- oförändrad: 60
 ## onboarding
 - override: 7
 - converged 🎉: 0
@@ -2187,17 +2192,6 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## partnership
 - override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 47
-## payment
-- override: 4
 - converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
@@ -2206,14 +2200,10 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 392
-  · [override] Company → 'Bolag'
-  · [override] Please switch to company → 'Vänligen byt till bolag'
-  · [override] The main currency of the company, used to display monetary f → 'Bolagets huvudvaluta, används för att vi'
-  · [override] You cannot change the company of a payment provider with exi → 'Du kan inte byta bolag för en betalnings'
-## payment_adyen
-- override: 0
-- converged 🎉: 0
+- oförändrad: 45
+## payment
+- override: 4
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2221,7 +2211,22 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 116
+- oförändrad: 391
+  · [override] Company → 'Bolag'
+  · [override] Please switch to company → 'Vänligen byt till bolag'
+  · [override] The main currency of the company, used to display monetary f → 'Bolagets huvudvaluta, används för att vi'
+  · [override] You cannot change the company of a payment provider with exi → 'Du kan inte byta bolag för en betalnings'
+## payment_adyen
+- override: 0
+- converged 🎉: 14
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 102
 ## payment_aps
 - override: 0
 - converged 🎉: 0
@@ -2235,7 +2240,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 30
 ## payment_asiapay
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 7
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2243,7 +2248,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 73
+- oförändrad: 66
 ## payment_authorize
 - override: 0
 - converged 🎉: 0
@@ -2257,7 +2262,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 61
 ## payment_buckaroo
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2265,10 +2270,10 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 47
+- oförändrad: 43
 ## payment_custom
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2276,7 +2281,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 26
+- oförändrad: 25
 ## payment_demo
 - override: 0
 - converged 🎉: 0
@@ -2303,7 +2308,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] DPO Company Token → 'DPO bolagstoken'
 ## payment_ecpay
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2311,7 +2316,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 35
+- oförändrad: 32
 ## payment_flutterwave
 - override: 0
 - converged 🎉: 0
@@ -2347,7 +2352,18 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 78
 ## payment_mollie
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 41
+## payment_nuvei
+- override: 0
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2356,20 +2372,9 @@ Al → 'Modul för digital fakturering\n=========='
 - flagged 🚫: 0
 - borttagen: 0
 - oförändrad: 42
-## payment_nuvei
-- override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 44
 ## payment_paymob
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2377,7 +2382,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 51
+- oförändrad: 49
 ## payment_paypal
 - override: 0
 - converged 🎉: 0
@@ -2391,7 +2396,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 70
 ## payment_payu
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2399,10 +2404,32 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 35
+- oförändrad: 33
 ## payment_qfpay
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 4
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 26
+## payment_razorpay
+- override: 0
+- converged 🎉: 2
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 63
+## payment_redsys
+- override: 0
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2411,31 +2438,9 @@ Al → 'Modul för digital fakturering\n=========='
 - flagged 🚫: 0
 - borttagen: 0
 - oförändrad: 29
-## payment_razorpay
-- override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 65
-## payment_redsys
-- override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 31
 ## payment_stripe
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 10
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2443,7 +2448,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 88
+- oförändrad: 78
 ## payment_toss_payments
 - override: 0
 - converged 🎉: 0
@@ -2457,7 +2462,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 27
 ## payment_worldline
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2465,10 +2470,10 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 56
+- oförändrad: 52
 ## payment_xendit
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 6
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2476,7 +2481,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 64
+- oförändrad: 58
 ## phone_validation
 - override: 0
 - converged 🎉: 0
@@ -2490,7 +2495,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 70
 ## point_of_sale
 - override: 16
-- converged 🎉: 4
+- converged 🎉: 9
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2498,7 +2503,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 1913
+- oförändrad: 1908
   · [override] All available pricelists must be in the same currency as the → 'Alla tillgängliga prislistor måste vara '
   · [override] All payment methods must be in the same currency as the Sale → 'Alla betalningsmetoder måste vara i samm'
   · [override] Choose a specific fiscal position at the order depending on  → 'Välj en specifik skatteområde vid bestäl'
@@ -2528,16 +2533,18 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 135
 ## portal
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 2
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 250
+- borttagen: 2
+- oförändrad: 246
+  · [ny] "Authorization": f"bearer {api_key}", → ''
   · [override] Multi company reports are not supported. → 'Rapporter för flera bolag stöds inte.'
+  · [ny] api_key = os.environ["ODOO_API_KEY"] → ''
 ## portal_discuss
 - override: 0
 - converged 🎉: 0
@@ -2652,17 +2659,6 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 6
 ## pos_event
 - override: 0
-- converged 🎉: 1
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 62
-## pos_event_sale
-- override: 0
 - converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
@@ -2671,7 +2667,19 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
+- oförändrad: 63
+## pos_event_sale
+- override: 0
+- converged 🎉: 0
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 1
+- flagged 🚫: 0
+- borttagen: 0
 - oförändrad: 8
+  · [ny] Sales Order → ''
 ## pos_glory_cash
 - override: 0
 - converged 🎉: 0
@@ -2807,6 +2815,17 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 35
 ## pos_qfpay
 - override: 0
+- converged 🎉: 3
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 27
+## pos_razorpay
+- override: 0
 - converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
@@ -2815,18 +2834,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 29
-## pos_razorpay
-- override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 43
+- oförändrad: 42
 ## pos_repair
 - override: 0
 - converged 🎉: 0
@@ -2862,7 +2870,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 3
 ## pos_safaricom
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -2870,7 +2878,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 61
+- oförändrad: 60
 ## pos_sale
 - override: 0
 - converged 🎉: 0
@@ -2928,15 +2936,16 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 14
 ## pos_self_order
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 7
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 1
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 358
+- oförändrad: 351
+  · [ny] Service fee: → ''
 ## pos_self_order_bancontact_pay
 - override: 0
 - converged 🎉: 0
@@ -3027,7 +3036,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 12
 ## pos_stock
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3035,7 +3044,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 104
+- oförändrad: 105
   · [override] Company → 'Bolag'
 ## pos_stripe
 - override: 1
@@ -3095,7 +3104,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 53
 ## product
 - override: 3
-- converged 🎉: 3
+- converged 🎉: 40
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3103,22 +3112,11 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 868
+- oförändrad: 831
   · [override] All Companies → 'Alla bolag'
   · [override] Company → 'Bolag'
   · [override] Company Settings → 'Bolagsinställningar'
 ## product_email_template
-- override: 0
-- converged 🎉: 1
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 10
-## product_expiry
 - override: 0
 - converged 🎉: 0
 - conflict ⚠️: 0
@@ -3128,7 +3126,18 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 94
+- oförändrad: 11
+## product_expiry
+- override: 0
+- converged 🎉: 8
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 86
 ## product_margin
 - override: 0
 - converged 🎉: 0
@@ -3154,18 +3163,16 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Show your company love around you =). → 'Visa din omgivning hur mycket du älskar '
 ## project
 - override: 7
-- converged 🎉: 2
+- converged 🎉: 5
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 2
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 909
+- oförändrad: 908
   · [override] Company → 'Bolag'
-  · [ny] Milestones Reached → ''
-  · [ny] Next Milestone → ''
   · [override] The project and the associated partner must be linked to the → 'Projektet och den associerade partnern m'
   · [override] The project's company cannot be changed if its analytic acco → 'Projektets bolag kan inte ändras om dess'
   · [override] The task and the associated partner must be linked to the sa → 'Uppgiften och den tillhörande partnern m'
@@ -3284,7 +3291,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 7
 ## project_sale_expense
 - override: 0
-- converged 🎉: 2
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3292,7 +3299,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 8
+- oförändrad: 10
 ## project_sms
 - override: 0
 - converged 🎉: 0
@@ -3339,7 +3346,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 5
 ## project_timesheet_holidays
 - override: 1
-- converged 🎉: 2
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3347,7 +3354,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 28
+- oförändrad: 30
   · [override] Company → 'Bolag'
 ## project_todo
 - override: 0
@@ -3362,17 +3369,18 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 103
 ## purchase
 - override: 5
-- converged 🎉: 1
+- converged 🎉: 6
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 1
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 653
+- oförändrad: 648
   · [override] Company → 'Bolag'
   · [override] Default on whether the sales price used on the product and i → 'Standard om huruvida det försäljningspri'
+  · [ny] Failed to send the email. → ''
   · [override] Put an address if you want to deliver directly from the vend → 'Ange en adress om du vill leverera direk'
   · [override] Technical field to filter the available taxes depending on t → 'Tekniskt fält för att filtrera de tillgä'
   · [override] This analysis allows you to easily check and analyse your co → 'Med denna analys kan du enkelt kontrolle'
@@ -3411,7 +3419,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 7
 ## purchase_edi_ubl_bis3
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3419,7 +3427,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 9
+- oförändrad: 10
 ## purchase_mrp
 - override: 0
 - converged 🎉: 0
@@ -3455,7 +3463,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 11
 ## purchase_requisition
 - override: 2
-- converged 🎉: 1
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3463,7 +3471,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 152
+- oförändrad: 151
   · [override] Company → 'Bolag'
   · [override] You cannot change the Agreement Type or Company of a not dra → 'Du kan inte ändra avtalstyp eller bolag '
 ## purchase_requisition_stock
@@ -3479,7 +3487,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 12
 ## purchase_stock
 - override: 2
-- converged 🎉: 2
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3487,7 +3495,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 210
+- oförändrad: 212
   · [override] Company → 'Bolag'
   · [override] Put an address if you want to deliver directly from the vend → 'Ange en adress om du vill leverera direk'
 ## rating
@@ -3504,7 +3512,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] " or someone from the same company can give it a rating. → '" eller så kan någon från samma bolag ge'
 ## repair
 - override: 1
-- converged 🎉: 2
+- converged 🎉: 5
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3512,23 +3520,22 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 280
+- oförändrad: 277
   · [override] Company → 'Bolag'
 ## resource
 - override: 3
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
-- borttagen: 1
+- borttagen: 0
 - oförändrad: 162
   · [override] Company → 'Bolag'
   · [override] If empty, this is a generic time off for the company. If a r → 'Om det är tomt är detta en generisk ledi'
   · [override] Number of hours to work on the company schedule to be consid → 'Antal timmar att arbeta enligt bolagets '
-  · [ny] Work time rate versus the full time working schedule: above 100 % when → ''
 ## resource_mail
 - override: 0
 - converged 🎉: 0
@@ -3584,7 +3591,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 37
 ## sale_edi_ubl
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3592,7 +3599,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 19
+- oförändrad: 18
 ## sale_expense
 - override: 0
 - converged 🎉: 0
@@ -3617,7 +3624,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 7
 ## sale_gelato
 - override: 1
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3625,7 +3632,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 64
+- oförändrad: 63
   · [override] Company → 'Bolag'
 ## sale_gelato_stock
 - override: 0
@@ -3662,7 +3669,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 19
 ## sale_management
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3670,7 +3677,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 142
+- oförändrad: 140
   · [override] Company → 'Bolag'
 ## sale_margin
 - override: 0
@@ -3707,7 +3714,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 2
 ## sale_pdf_quote_builder
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3715,7 +3722,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 113
+- oförändrad: 114
   · [override] Company → 'Bolag'
 ## sale_product_matrix
 - override: 0
@@ -3730,7 +3737,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 18
 ## sale_project
 - override: 0
-- converged 🎉: 3
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3738,7 +3745,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 131
+- oförändrad: 130
 ## sale_project_margin
 - override: 0
 - converged 🎉: 0
@@ -3752,7 +3759,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 12
 ## sale_project_stock
 - override: 0
-- converged 🎉: 2
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3760,7 +3767,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 11
+- oförändrad: 13
 ## sale_project_stock_account
 - override: 0
 - converged 🎉: 0
@@ -3829,7 +3836,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 2
 ## sale_stock
 - override: 2
-- converged 🎉: 2
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3837,7 +3844,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 159
+- oförändrad: 160
   · [override] Company → 'Bolag'
   · [override] You must have a warehouse for line using a delivery in diffe → 'Du måste ha ett lager för linje som anvä'
 ## sale_stock_margin
@@ -3864,7 +3871,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 11
 ## sale_timesheet
 - override: 3
-- converged 🎉: 2
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3872,7 +3879,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 227
+- oförändrad: 229
   · [override] Each employee has a chance to see the impact of his work.
    → 'Varje anställd har en chans att se effek'
   · [override] Real responsibilities and challenges in a fast evolving comp → 'Verkligt ansvar och utmaningar i ett sna'
@@ -3890,7 +3897,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 6
 ## sales_team
 - override: 5
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3898,7 +3905,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 123
+- oförändrad: 124
   · [override] Company → 'Bolag'
   · [override] Member Company → 'Medlemsbolag'
   · [override] The default company for this user. → 'Standardbolaget för den här användaren.'
@@ -3931,7 +3938,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## snailmail
 - override: 1
-- converged 🎉: 3
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -3939,7 +3946,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 107
+- oförändrad: 110
   · [override] Company → 'Bolag'
 ## snailmail_account
 - override: 1
@@ -3967,16 +3974,19 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## spreadsheet
 - override: 1
-- converged 🎉: 0
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 3
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 2472
+- borttagen: 2
+- oförändrad: 2466
+  · [ny] No chart suggestions available for the selected data. Note that the or → ''
+  · [ny] Select cells containing data to see chart suggestions. Note that the o → ''
   · [override] The company to take the exchange rate from. → 'Bolaget som valutakursen ska hämtas från'
+  · [ny] The selected columns don't cover the same rows. Select the same rows i → ''
 ## spreadsheet_account
 - override: 5
 - converged 🎉: 0
@@ -3995,7 +4005,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] The company. → 'Bolaget.'
 ## spreadsheet_dashboard
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4003,7 +4013,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 103
+- oförändrad: 104
   · [override] Companies → 'Bolag'
 ## spreadsheet_dashboard_account
 - override: 0
@@ -4062,7 +4072,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 57
 ## spreadsheet_dashboard_pos_hr
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4070,7 +4080,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 24
+- oförändrad: 23
 ## spreadsheet_dashboard_pos_restaurant
 - override: 0
 - converged 🎉: 0
@@ -4140,7 +4150,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 15
 ## stock
 - override: 15
-- converged 🎉: 9
+- converged 🎉: 19
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4148,7 +4158,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 1897
+- oförändrad: 1887
   · [override] Changing the company of this record is forbidden at this poi → 'Det är inte tillåtet att ändra bolaget p'
   · [override] Company → 'Bolag'
   · [override] Leave this field empty if this route is shared between all c → 'Lämna detta fält tomt om rutten delas av'
@@ -4184,7 +4194,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Technical field to correctly show the currently selected com → 'Tekniskt fält för att korrekt visa det v'
 ## stock_delivery
 - override: 0
-- converged 🎉: 3
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4192,7 +4202,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 145
+- oförändrad: 146
 ## stock_dropshipping
 - override: 1
 - converged 🎉: 0
@@ -4207,7 +4217,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## stock_fleet
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4215,7 +4225,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 116
+- oförändrad: 115
 ## stock_landed_costs
 - override: 1
 - converged 🎉: 1
@@ -4253,7 +4263,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company → 'Bolag'
 ## survey
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4261,7 +4271,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 910
+- oförändrad: 907
 ## survey_crm
 - override: 2
 - converged 🎉: 0
@@ -4288,7 +4298,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 2
 ## uom
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4296,7 +4306,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 65
+- oförändrad: 64
 ## utm
 - override: 0
 - converged 🎉: 1
@@ -4310,15 +4320,15 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 107
 ## web
 - override: 15
-- converged 🎉: 9
+- converged 🎉: 8
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 5
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 5163
+- borttagen: 4
+- oförändrad: 5160
   · [override] <strong>Company address block</strong> → '<strong>Adressblock för bolaget</strong>'
   · [override] <strong>Company details block</strong> → '<strong>Block för bolagsuppgifter</stron'
   · [override] Companies → 'Bolag'
@@ -4334,6 +4344,11 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Contains the company address. → 'Innehåller bolagets adress.'
   · [override] Contains the company details. → 'Innehåller uppgifter om bolaget.'
   · [override] Values set here are company-specific. → 'Värden som anges här är bolagsspecifika.'
+  · [ny] adjust|adjustments|area|crop|edit|editing|frame|image|images|landscape → ''
+  · [ny] adjust|adjustments|audio|balance|bars|bass|configure|control|controls| → ''
+  · [ny] air|air travel|aircraft|airplane|airplanes|airport|arrival|arrow|depar → ''
+  · [ny] ai|android|artificial intelligence|assistant|automation|bot|character| → ''
+  · [ny] anniversary|baked|baked goods|bakery|birthday|cake|candle|candles|cele → ''
 ## web_hierarchy
 - override: 0
 - converged 🎉: 0
@@ -4347,15 +4362,21 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 18
 ## web_tour
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 0
+- ny (manuell): 6
 - flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 70
+- borttagen: 1
+- oförändrad: 68
+  · [ny] Click on element → ''
+  · [ny] Drag element → ''
+  · [ny] Edit element → ''
+  · [ny] Hover element → ''
+  · [ny] Press %s → ''
+  · [ny] Select "%(value)s" as %(label)s. → ''
 ## web_unsplash
 - override: 0
 - converged 🎉: 0
@@ -4369,15 +4390,15 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 32
 ## website
 - override: 38
-- converged 🎉: 7
+- converged 🎉: 10
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 1
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 3498
+- oförändrad: 3496
   · [override] " This company transformed our business. <br/>Their solution → '"Det här bolaget förändrade vår verksamh'
   · [override] 50,000+ companies run Odoo <br class="d-none d-lg-inline"/>t → '50 000+ bolag använder Odoo <br class="d'
   · [override] 50,000+ companies run Odoo to grow their businesses. → '50 000+ bolag använder Odoo för att utve'
@@ -4408,7 +4429,6 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Our Company → 'Vårt Bolag'
   · [override] Our company → 'Vårt bolag'
   · [override] Our company specializes in consulting, product development,  → 'Vårt bolag är specialiserat på konsultve'
-  · [ny] Please select at least one option. → ''
   · [override] The company this website is linked to → 'Bolaget som hemsidan är kopplad till'
   · [override] The company “%(company_name)s” cannot be archived because it → 'Bolaget "%(company_name)s" kan inte arki'
   · [override] The evolution of our company → 'Utvecklingen av vårt bolag'
@@ -4424,24 +4444,13 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
-- ny (manuell): 8
+- ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 12
-  · [ny] (irreversible, change the API key afterwards to the new one) → ''
-  · [ny] <i class="oi" data-icon="east"/>
-                            Enable th → ''
-  · [ny] <i class="oi" data-icon="east"/>
-                            Get an AP → ''
-  · [ny] <i class="oi" data-icon="east"/>
-                            Set up a  → ''
-  · [ny] Only administrators can switch to the Places API (New). → ''
-  · [ny] Switch to the new one → ''
-  · [ny] This API is deprecated. → ''
-  · [ny] Website Google Places Use Api New → ''
+- oförändrad: 20
 ## website_blog
 - override: 1
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4449,7 +4458,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 436
+- oförändrad: 437
   · [override] Write a small text here to describe your blog or company. → 'Skriv en liten text här för att beskriva'
 ## website_cf_turnstile
 - override: 0
@@ -4476,7 +4485,7 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Your Company → 'Ditt bolag'
 ## website_crm_iap_reveal
 - override: 8
-- converged 🎉: 7
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4484,7 +4493,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 81
+- oförändrad: 88
   · [override] 1 credit is consumed per visitor matching the website traffi → '1 kredit förbrukas per besökare som uppf'
   · [override] Choose whether to track companies only or companies and thei → 'Välj om du vill spåra endast bolag eller'
   · [override] Companies → 'Bolag'
@@ -4506,7 +4515,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 12
 ## website_crm_partner_assign
 - override: 0
-- converged 🎉: 3
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4514,7 +4523,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 211
+- oförändrad: 213
 ## website_crm_sms
 - override: 0
 - converged 🎉: 0
@@ -4528,17 +4537,6 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 6
 ## website_customer
 - override: 0
-- converged 🎉: 0
-- conflict ⚠️: 0
-- ny (redan rätt): 0
-- ny (korrigerad): 0
-- ny (vår): 0
-- ny (manuell): 0
-- flagged 🚫: 0
-- borttagen: 0
-- oförändrad: 68
-## website_event
-- override: 2
 - converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
@@ -4547,7 +4545,18 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 339
+- oförändrad: 67
+## website_event
+- override: 2
+- converged 🎉: 0
+- conflict ⚠️: 0
+- ny (redan rätt): 0
+- ny (korrigerad): 0
+- ny (vår): 0
+- ny (manuell): 0
+- flagged 🚫: 0
+- borttagen: 0
+- oförändrad: 340
   · [override] The website must be from the same company as the event. → 'Webbplatsen måste vara från samma bolag '
   · [override] Use this paragraph to write a short text about your events o → 'Använd detta stycke för att skriva en ko'
 ## website_event_booth
@@ -4632,7 +4641,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 34
 ## website_event_track
 - override: 3
-- converged 🎉: 2
+- converged 🎉: 3
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4640,7 +4649,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 483
+- oförändrad: 482
   · [override] Company → 'Bolag'
   · [override] Company Name → 'Bolagsnamn'
   · [override] Description of the partner (name, function and company name) → 'Beskrivning av partnern (namn, function '
@@ -4679,7 +4688,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 105
 ## website_forum
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4687,7 +4696,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 731
+- oförändrad: 732
 ## website_google_map
 - override: 0
 - converged 🎉: 0
@@ -4816,7 +4825,7 @@ Al → 'Modul för digital fakturering\n=========='
 - oförändrad: 24
 ## website_partnership
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 2
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4824,7 +4833,7 @@ Al → 'Modul för digital fakturering\n=========='
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 42
+- oförändrad: 40
 ## website_payment
 - override: 0
 - converged 🎉: 0
@@ -4861,15 +4870,15 @@ Al → 'Modul för digital fakturering\n=========='
   · [override] Company Name → 'Bolagsnamn'
 ## website_sale
 - override: 4
-- converged 🎉: 5
+- converged 🎉: 7
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
 - ny (vår): 0
 - ny (manuell): 0
 - flagged 🚫: 0
-- borttagen: 1
-- oförändrad: 1220
+- borttagen: 0
+- oförändrad: 1218
   · [override] Company → 'Bolag'
   · [override] Company Name → 'Bolagsnamn'
   · [override] Only the company's websites are allowed.
@@ -4888,7 +4897,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - oförändrad: 67
 ## website_sale_gelato
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4896,7 +4905,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 14
+- oförändrad: 15
 ## website_sale_loyalty
 - override: 0
 - converged 🎉: 0
@@ -4932,7 +4941,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - oförändrad: 6
 ## website_sale_project
 - override: 0
-- converged 🎉: 0
+- converged 🎉: 1
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4940,7 +4949,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 11
+- oförändrad: 10
 ## website_sale_slides
 - override: 0
 - converged 🎉: 0
@@ -4965,7 +4974,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - oförändrad: 53
 ## website_slides
 - override: 0
-- converged 🎉: 2
+- converged 🎉: 4
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -4973,7 +4982,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 1148
+- oförändrad: 1146
 ## website_slides_forum
 - override: 0
 - converged 🎉: 0
@@ -5009,7 +5018,7 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - oförändrad: 9
 ## website_timesheet
 - override: 0
-- converged 🎉: 1
+- converged 🎉: 0
 - conflict ⚠️: 0
 - ny (redan rätt): 0
 - ny (korrigerad): 0
@@ -5017,4 +5026,4 @@ Leave the Company f → 'Endast bolagets hemsidor är tillåtna.\nLä'
 - ny (manuell): 0
 - flagged 🚫: 0
 - borttagen: 0
-- oförändrad: 5
+- oförändrad: 6
